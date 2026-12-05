@@ -24,7 +24,8 @@
 //   ctx.do.eat()
 //   ctx.do.idle()
 //   ctx.do.survive()      the common reflexes, or null: come up for air, eat when hungry and
-//                         nobody is close, fight a monster in our face, step away from a creeper
+//                         nobody is close, step away from a creeper, fight a monster in our
+//                         face (one at a time) or, while unarmed, move away from it ('evade')
 //   ctx.target(enemies)   whom to fight: the current opponent while close, else the nearest
 //   ctx.cornered()        the enemy who is hitting us from close by (or whom we are already
 //                         fighting at close range), else null. Check it before anything else.
@@ -92,11 +93,23 @@ function startBrain (bot, S, variant, params, { log, event }) {
         if (creeper) return ctx.do.flee(creeper, { distance: 12, ms: 6000 })
         const enemy = S.nearestEnemy()
         if (S.wantsToEat() && (!enemy || enemy.distance > 12)) return ctx.do.eat()
-        const monster = S.hostilesNear(5).find(e => e.name !== 'creeper' && e.name !== 'enderman')
+        const mobs = S.hostilesNear(16).filter(e => e.name !== 'creeper' && e.name !== 'enderman')
+        const dist = e => e.position.distanceTo(bot.entity.position)
+        // unarmed, a mob is not worth a fight (two of them killed the entry on the real server):
+        // get away; the caller may then shelter
+        if (!S.me().armed) {
+          if (ctx.jobName() === 'evade' && ctx.jobAge() < 6) return ctx.do.job('evade', () => {})
+          const near = mobs.find(e => dist(e) < 8)
+          return near ? ctx.do.job('evade', token => S.flee(token, { from: near, distance: 24, ms: 8000 })) : null
+        }
+        // one target until it is dead or gone: switching between two mobs every tick lands no hits
+        const cur = (ctx.jobName() || '').match(/^fight:[a-z_]+#(\d+)$/)
+        const current = cur && mobs.find(e => String(e.id) === cur[1] && dist(e) < 8)
+        const monster = current || mobs.find(e => dist(e) < 5)
         if (monster) return ctx.do.fight(monster, { leash: 12, ms: 20000 })
         // archers do not come to us: charge them, standing still under fire is the worst option
-        const archer = S.hostilesNear(16).find(e => ['skeleton', 'stray', 'bogged', 'pillager'].includes(e.name))
-        if (archer && (S.me().hurtAgo < 5 || archer.position.distanceTo(bot.entity.position) < 10)) return ctx.do.fight(archer, { leash: 24, ms: 20000 })
+        const archer = mobs.find(e => ['skeleton', 'stray', 'bogged', 'pillager'].includes(e.name) && (S.me().hurtAgo < 5 || dist(e) < 10))
+        if (archer) return ctx.do.fight(archer, { leash: 24, ms: 20000 })
         return null
       }
     }

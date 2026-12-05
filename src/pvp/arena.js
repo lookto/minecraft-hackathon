@@ -24,6 +24,9 @@
 //                 --bots-per-round 2 --kit stone_sword --cap-minutes 2
 //   --spawn-spacing  bots start on a grid with this many blocks between neighbours (default 1:
 //               all within 4 blocks of one point; 8 puts duellists 11+ blocks apart)
+//   --biomes    where rounds are placed, rotating (default forest,plains,birch_forest,taiga,
+//               forest,savanna,flower_forest,plains). "--biomes plains,savanna --time 12500" is
+//               the hard scenario seen on the real server: few trees and the round starts at dusk.
 //   --time      time of day at the start in ticks (1000 = morning; 11500 = half a minute
 //               before dusk, to test nights)
 //
@@ -160,14 +163,14 @@ function saveState (state) { fs.mkdirSync(RESULTS, { recursive: true }); fs.writ
 
 // A fresh spot: next point of a spiral, moved to the nearest biome of a rotating list (so it is
 // land with the usual resources), not within SPACING of any earlier round on this arena.
-async function pickLocation (arena) {
+async function pickLocation (arena, biomes = BIOMES) {
   const state = loadState()
   const a = (state[`arena${arena}`] ||= { next: 0, used: [] })
   for (let attempt = 0; attempt < 12; attempt++) {
     const k = a.next++
     const r = SPACING * Math.sqrt(k + 1)
     const x0 = Math.round(Math.cos(k * 2.4) * r); const z0 = Math.round(Math.sin(k * 2.4) * r)
-    const biome = BIOMES[k % BIOMES.length]
+    const biome = biomes[k % biomes.length]
     const out = await rcon(arena, `execute positioned ${x0} 0 ${z0} run locate biome minecraft:${biome}`)
     const m = out.match(/\[(-?\d+), [~\d-]+, (-?\d+)\]/)
     if (!m) continue
@@ -214,7 +217,7 @@ async function placeBots (arena, names, x, z, spacing = 1) {
   return null
 }
 
-async function runRound ({ arena, lineup, capMs, tag, time, seq, quiet, kit = [], spacing = 1 }) {
+async function runRound ({ arena, lineup, capMs, tag, time, seq, quiet, kit = [], spacing = 1, biomes }) {
   const id = `${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}-a${arena}-${seq}`
   const dir = path.join(RESULTS, 'rounds', id)
   fs.mkdirSync(dir, { recursive: true })
@@ -297,7 +300,7 @@ async function runRound ({ arena, lineup, capMs, tag, time, seq, quiet, kit = []
     for (const n of names) await rcon(arena, `tag ${n} add arenabot`)
     let loc, positions
     for (let attempt = 0; attempt < 6 && !positions; attempt++) {
-      loc = await pickLocation(arena)
+      loc = await pickLocation(arena, biomes)
       positions = await placeBots(arena, names, loc.x, loc.z, spacing)
       if (!positions) await rcon(arena, 'forceload remove all')
     }
@@ -418,7 +421,7 @@ async function main () {
     while (next < lineups.length) {
       const seq = next++
       try {
-        const r = await runRound({ arena, lineup: lineups[seq], capMs, tag, time, kit, spacing: Number(args['spawn-spacing'] || 1), seq: seq + 1, quiet: !!args.quiet })
+        const r = await runRound({ arena, lineup: lineups[seq], capMs, tag, time, kit, spacing: Number(args['spawn-spacing'] || 1), biomes: args.biomes ? String(args.biomes).split(',') : undefined, seq: seq + 1, quiet: !!args.quiet })
         if (r) done.push(r)
       } catch (err) {
         console.log(`[arena${arena}] round ${seq + 1} FAILED: ${err.message}`)

@@ -33,7 +33,7 @@ module.exports = {
         const cornered = ctx.cornered()
         if (cornered) return ctx.do.fight(cornered.entity)
         if (!st.ran) {
-          if (ctx.last('run')) st.ran = true
+          if (ctx.last('run') && !ctx.last('run').error) st.ran = true
           else return ctx.do.job('run', token => S.travelFrom(token, S.spawnPoint, { distance: p.runDistance, ms: 60000 }))
         }
         const ready = S.hasStoneSword() || ctx.last('gear')?.value === false

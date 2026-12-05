@@ -2,7 +2,10 @@
 // says, then come back and hunt. The trigger is the experiment: by clock, by gear, by the
 // number of players left, or any combination (whichever comes first).
 const params = {
-  runDistance: 300,
+  runDistance: 300, // the opening run ends here at the latest
+  minRun: 110, // ... or from here on as soon as no player is within runClear and trees are near
+  runClear: 70,
+  nightRun: 60, // ... or here if it is night (then: straight into a hole)
   // --- when to switch to hunting (latched; any trigger that is set can fire) ---
   huntAfter: 600, // seconds since the start; 0 = the clock never triggers
   huntGear: ['iron_sword', 'shield'], // hunt once all of these are owned; [] = gear never triggers
@@ -53,6 +56,11 @@ module.exports = {
       if (!last || last.value !== false || Date.now() - last.at > 20000) return shelter('dig')
       return null
     }
+    let treeCheck = { at: 0, value: false }
+    function trees () { // logs within 20 blocks; looked up at most once a second
+      if (Date.now() - treeCheck.at > 1000) treeCheck = { at: Date.now(), value: S.findBlocks(Object.keys(bot.registry.blocksByName).filter(S.isLog), 20, 1).length > 0 }
+      return treeCheck.value
+    }
     function trigger () {
       if (p.huntAfter > 0 && ctx.elapsed() > p.huntAfter) return 'clock'
       const armour = S.gear().armour.length
@@ -67,8 +75,16 @@ module.exports = {
         const cornered = ctx.cornered({ hits: 1, grace: 3 })
         if (cornered) return ctx.do.fight(cornered.entity)
         if (!st.ran) {
-          if (ctx.last('run')) st.ran = true
+          // The run ends at runDistance, or earlier as soon as nobody is near and there is wood:
+          // on the real map 300 blocks took 146 s and ended where no tree stood. By night it
+          // ends as soon as nobody is near: get into the ground, do not jog through monsters.
+          const from = Math.hypot(bot.entity.position.x - S.spawnPoint.x, bot.entity.position.z - S.spawnPoint.z)
+          const clear = !S.players().some(o => o.distance < p.runClear)
+          if (ctx.last('run') && !ctx.last('run').error) st.ran = true
+          else if (clear && from >= p.minRun && trees()) st.ran = true
+          else if (clear && from >= p.nightRun && S.isNight()) st.ran = true
           else return ctx.do.job('run', token => S.travelFrom(token, S.spawnPoint, { distance: p.runDistance, ms: 150000 }))
+          ctx.log(`run ends ${Math.round(from)} blocks from the spawn`)
         }
         const stone = (S.hasStoneSword() && S.hasStonePickaxe()) || ctx.last('gear')?.value === false
         if (!st.hunting && stone) {
@@ -93,9 +109,15 @@ module.exports = {
         // and waited for each other forever.)
         if (ctx.jobName()?.startsWith('flee:') && ctx.jobAge() < 25) return null // finish the escape, no dithering at the edge of avoidRange
         if (enemy && enemy.distance < p.avoidRange) return ctx.do.flee(enemy.entity, { distance: p.avoidRange + 40, ms: 25000 })
+        if (sheltered() && S.isNight() && S.submergedSeconds() < 5) return ctx.do.idle() // sealed in: ignore what walks around above
         const reflex = ctx.do.survive()
         if (reflex) return reflex
-        if (!stone) return ctx.do.job('gear', token => S.gearStone(token, { pickaxe: true, planks: p.planks }))
+        if (!stone) {
+          // no sword yet and it is night: a hole first, wood at sunrise
+          const dark = night()
+          if (dark) return dark
+          return ctx.do.job('gear', token => S.gearStone(token, { pickaxe: true, planks: p.planks }))
+        }
         const dark = night()
         if (dark) return dark
         // food whenever animals are around (retried every two minutes), it decides long games
