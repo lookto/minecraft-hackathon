@@ -34,7 +34,7 @@ module.exports = function (S) {
   S.HOSTILE = HOSTILE
   S.hitsTaken = (seconds = 4) => hurts.filter(t => Date.now() - t < seconds * 1000).length
   S.timeOfDay = () => bot.time?.timeOfDay ?? 0
-  S.isNight = () => { const t = S.timeOfDay(); return t > 12800 && t < 23200 }
+  S.isNight = () => { const t = S.timeOfDay(); return t > 12300 && t < 23500 } // dusk to dawn, with a margin
   S.hostilesNear = (r = 16) => {
     const me = bot.entity.position
     return Object.values(bot.entities)

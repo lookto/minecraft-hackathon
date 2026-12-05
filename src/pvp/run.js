@@ -134,7 +134,53 @@ function main () {
     if (!startedAt && (startMode === 'stdin' || Date.now() - joinedAt < 5000)) { setTimeout(() => bot.respawn(), 500); return }
     log('died')
     event('death', last || {})
-    finish('death', supervised ? 76 : 0) // supervised: stay out until "!reset"; arena: just end
+    // give the server's death message a moment to arrive so we can say who did it
+    setTimeout(() => {
+      if (announce) say(killedBy ? `${killedBy} killed me. Remember that name.` : (deathCause ? `I am dead: ${deathCause}.` : 'I am dead.'))
+      setTimeout(() => finish('death', supervised ? 76 : 0), announce ? 400 : 0) // supervised: stay out until "!reset"; arena: just end
+    }, announce ? 600 : 0)
+  })
+
+  // --- chat announcements: kills, our death and who did it, low health -------------------
+  // On by default for the real event; the arena (stdin start) keeps its chat clean.
+  // --quiet or PVP_QUIET=1 turns them off. Plain chat only, never a command.
+  const announce = startMode !== 'stdin' && !args.quiet && process.env.PVP_QUIET !== '1'
+  const LOW_HP = 6 // 3 hearts
+  let kills = 0
+  let killedBy = null
+  let deathCause = null
+  let lowArmed = true
+  let lastSay = 0
+  function say (text) {
+    if (!text || text.startsWith('/')) return
+    lastSay = Date.now()
+    try { bot.chat(text.slice(0, 200)) } catch {}
+  }
+  // vanilla death messages: "<victim> was slain by <killer>", "... whilst trying to escape <killer>", "<victim> drowned"
+  bot.on('messagestr', (text, position) => {
+    if (!announce || position === 'game_info' || !bot.username) return
+    const line = String(text).trim()
+    const me = bot.username
+    const m = line.match(/^(\w{1,16}) (.+)$/)
+    if (!m || line.startsWith('<') || line.startsWith('[')) return
+    const [, victim, rest] = m
+    const by = (rest.match(/\b(?:by|escape|fighting) (\w{1,16})/) || [])[1] || null
+    if (victim === me) {
+      killedBy = by
+      deathCause = rest.replace(/\.$/, '')
+    } else if (by === me && startedAt) {
+      kills++
+      log(`killed ${victim}`)
+      say(`${victim} has fallen to ${me}. ${kills} down.`)
+    }
+  })
+  bot.on('health', () => {
+    if (!announce || !startedAt || bot.health <= 0) return
+    if (bot.health > 12) lowArmed = true
+    if (bot.health <= LOW_HP && lowArmed && Date.now() - lastSay > 3000) {
+      lowArmed = false
+      say(`Help! I am down to ${Math.ceil(bot.health / 2)} heart${Math.ceil(bot.health / 2) === 1 ? '' : 's'}!`)
+    }
   })
 
   let joinedAt = Date.now()

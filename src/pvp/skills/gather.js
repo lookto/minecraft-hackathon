@@ -123,7 +123,7 @@ module.exports = function (S) {
       check(token)
       const before = ironCount()
       const mined = await mineNearest(token, ['iron_ore', 'deepslate_iron_ore'], m => before + m >= count,
-        { range, gotoMs: Math.min(60000, Math.max(1000, end - Date.now())), exposedBonus: 4 })
+        { range, gotoMs: Math.min(60000, Math.max(1000, end - Date.now())), exposedBonus: -10 }) // ore in a cave wall means monsters: prefer ore we tunnel to
       if (mined === null) { S.log('no iron ore within', range); await S.explore(token, 48) } else if (mined) S.log(`mined ${mined} iron ore, have ${ironCount()}`)
     }
     return ironCount() >= count

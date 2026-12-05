@@ -15,6 +15,8 @@ const params = {
   avoidRange: 24, // move away from players closer than this
   shelter: 'dig', // how to wait when there is nothing left to do: 'dig' | 'pillar'
   pillarHeight: 10,
+  nightShelter: true, // dig in from dusk to dawn (also while hunting)
+  nightFightRange: 12, // ... but fight players who come this close
   // --- hunting ---
   chaseRange: 160,
   // Duels with equal gear (stone swords, 10 each, results/pvp/league.md tags duel-*):
@@ -35,10 +37,22 @@ module.exports = {
     st.tries = {} // gear item -> failed attempts
     const sheltered = () => st.shelterAt && st.shelterAt.distanceTo(bot.entity.position) < 1.5
     const shelter = how => ctx.do.job('shelter', async token => {
-      const ok = how === 'dig' ? await S.digIn(token) : (await S.pillarUp(token, { height: p.pillarHeight })) >= 4
+      let ok = how === 'dig' ? await S.digIn(token) : (await S.pillarUp(token, { height: p.pillarHeight })) >= 4
+      // the ground would not do (cave or water below): wall ourselves in, or up a pillar
+      if (!ok && how === 'dig') ok = (S.scaffoldCount() >= 11 && await S.wallIn(token)) || (await S.pillarUp(token, { height: p.pillarHeight })) >= 4
       if (ok) st.shelterAt = bot.entity.position.clone()
       return ok
     })
+    // Night on the surface belongs to the monsters: wait in a sealed hole. Mining goes on,
+    // that is below ground anyway. Returns an intent, or null by day / when underground.
+    function night () {
+      if (!p.nightShelter || !S.isNight()) return null
+      if (sheltered()) return ctx.do.idle()
+      if (S.underground()) return null
+      const last = ctx.last('shelter')
+      if (!last || last.value !== false || Date.now() - last.at > 20000) return shelter('dig')
+      return null
+    }
     function trigger () {
       if (p.huntAfter > 0 && ctx.elapsed() > p.huntAfter) return 'clock'
       const armour = S.gear().armour.length
@@ -64,6 +78,10 @@ module.exports = {
         const enemy = ctx.target()
 
         if (st.hunting) {
+          // by night only fight who comes to us: in the league the first night (10 minutes
+          // in) killed more armed bots than players did, creepers at full health included
+          const dark = (!enemy || enemy.distance > p.nightFightRange) && night()
+          if (dark) return ctx.do.survive() || dark
           if (S.submergedSeconds() > 7 || ctx.jobName() === 'surface') { const r = ctx.do.survive(); if (r) return r } // air before glory
           if (enemy && !st.contact) { st.contact = true; ctx.event('contact', { enemy: enemy.name, distance: Math.round(enemy.distance) }) }
           if (enemy && enemy.distance < p.chaseRange) return ctx.do.fight(enemy.entity)
@@ -78,11 +96,8 @@ module.exports = {
         const reflex = ctx.do.survive()
         if (reflex) return reflex
         if (!stone) return ctx.do.job('gear', token => S.gearStone(token, { pickaxe: true, planks: p.planks }))
-        // night on the surface is for monsters: wait it out in a sealed hole (mining goes on below ground)
-        if (S.isNight() && !S.underground()) {
-          if (sheltered()) return ctx.do.idle()
-          if (ctx.last('shelter')?.value !== false || Date.now() - ctx.last('shelter').at > 30000) return shelter('dig')
-        }
+        const dark = night()
+        if (dark) return dark
         // food whenever animals are around (retried every two minutes), it decides long games
         const lastFood = ctx.last('food')
         if (S.foodCount() < p.food && !S.underground() && (!lastFood || lastFood.value || Date.now() - lastFood.at > 120000)) {

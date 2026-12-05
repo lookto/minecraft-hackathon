@@ -13,7 +13,7 @@ npm run final:fight  # challenge 2: lookto_behind_u joins the PvP server and wai
 | Server | `flat.oforge.com:25566` | `minecraft.oforge.com:25565` |
 | Bot name | `Sith_Lord` | `lookto_behind_u` |
 | What it does | Plot X 176..303, Z -64..63, ground y -61. Every block placed by hand, about 6.5 minutes, recites the Sith Code in chat. | Stands still until somebody writes `tu es` in chat, then runs, gears up hidden and hunts later. |
-| Controls | `--clear` is included: it empties the plot with `/fill` first if the bot has permission, otherwise it logs one line and builds anyway. Run the command again to resume or repair. `npm run final:unbuild` removes the temple by hand. | `!reset lookto` in chat: the bot drops everything, rejoins and waits for `tu es` again. After a death it stays out until reset. Ctrl-C quits. |
+| Controls | `--clear` is included: it empties the plot with `/fill` first if the bot has permission, otherwise it logs one line and builds anyway. Run the command again to resume or repair. `npm run final:unbuild` removes the temple by hand. | `!reset lookto` in chat: the bot drops everything, rejoins and waits for `tu es` again. After a death it stays out until reset. It announces in chat: each kill, its own death and who did it, and a call for help at 3 hearts or less (`-- --quiet` turns that off). Ctrl-C quits. |
 
 Add options after `--`, e.g. `npm run final:build -- --rate 20` if the server kicks the bot for
 placing too fast, or `npm run final:build -- --silent` to build without the chant.
