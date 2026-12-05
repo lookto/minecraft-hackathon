@@ -131,6 +131,9 @@ function main () {
     // for the start like everybody else. The arena runner (stdin mode) resets its bots before
     // "go", so there a death before the start never counts. In every other case death is
     // final, also before the start phrase: the bot never respawns to act again.
+    // Out of the round and waiting for a reset: a server with immediate respawn puts the idle
+    // body back at spawn where it may be killed again and again. That changes nothing.
+    if (process.env.PVP_DEAD === '1') return
     if (!startedAt && (startMode === 'stdin' || Date.now() - joinedAt < 5000)) { setTimeout(() => bot.respawn(), 500); return }
     log('died')
     event('death', last || {})
