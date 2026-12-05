@@ -1,0 +1,25 @@
+{
+  "name": "minecraft-hackathon",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node src/build/index.js",
+    "pvp": "node src/pvp/index.js",
+    "preview": "node src/build/preview.js",
+    "verify": "node src/build/verify.js",
+    "server": "docker compose up -d",
+    "final:build": "MC_HOST=flat.oforge.com MC_PORT=25566 node src/build/index.js --from 176,-61,-64 --to 303,-61,63 --design sith --size large --clear",
+    "final:fight": "MC_HOST=minecraft.oforge.com MC_PORT=25565 node src/pvp/index.js",
+    "final:unbuild": "MC_HOST=flat.oforge.com MC_PORT=25566 node src/build/unbuild.js --from 176,-61,-64 --to 303,-61,63 --design sith --size large",
+    "unbuild": "node src/build/unbuild.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-armor-manager": "^2.0.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "mineflayer-pvp": "^1.3.2",
+    "vec3": "^0.2.0"
+  }
+}

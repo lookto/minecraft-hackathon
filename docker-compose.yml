@@ -1,0 +1,159 @@
+# Local test servers (offline mode, so bots can join without Microsoft accounts).
+#   docker compose up -d                 start both
+#   docker compose up -d mc-creative     start only one
+#   docker exec -i mc rcon-cli           server console (or mc-creative)
+x-common: &common
+  image: itzg/minecraft-server
+  restart: unless-stopped
+
+x-env: &env
+  EULA: "TRUE"
+  VERSION: "26.1"
+  ONLINE_MODE: "FALSE"
+  MEMORY: "2G"
+  SPAWN_PROTECTION: "0"
+  ALLOW_FLIGHT: "TRUE"
+  VIEW_DISTANCE: "24"
+  MAX_PLAYERS: "30"
+  # Admin for the human player. (OPS would resolve the online-mode UUID, which does not
+  # match offline-mode players, so op on connect instead.) `Builder` is op so it may clear its plot with /fill (--clear); it places every block by hand.
+  RCON_CMDS_ON_CONNECT: |-
+    op lookto
+    op Builder
+    op Sith_Lord
+
+services:
+  # Survival world for the PvP challenge: localhost:25565
+  mc:
+    <<: *common
+    container_name: mc
+    ports:
+      - "25565:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+    volumes:
+      - mcdata:/data
+
+  # Flat creative world for the build challenge: localhost:25566
+  # Nobody is op here: the build bots must work without commands.
+  mc-creative:
+    <<: *common
+    container_name: mc-creative
+    ports:
+      - "25566:25565"
+    environment:
+      <<: *env
+      MODE: "creative"
+      FORCE_GAMEMODE: "TRUE"
+      DIFFICULTY: "peaceful"
+      LEVEL_TYPE: "minecraft:flat"
+      GENERATE_STRUCTURES: "FALSE"
+      SPAWN_MONSTERS: "FALSE"
+      # permanent noon and clear sky (gamerule names as of 26.1)
+      RCON_CMDS_STARTUP: |-
+        time set noon
+        gamerule advance_time false
+        weather clear
+        gamerule advance_weather false
+    volumes:
+      - mcdata-creative:/data
+
+  # PvP test arenas for the tournament runner (src/pvp/arena.js): survival worlds on
+  # localhost:25571-25576, controlled through `docker exec arenaN rcon-cli`.
+  # Not started by default:  docker compose --profile arena up -d
+  arena1:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena1
+    ports:
+      - "25571:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena1:/data
+  arena2:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena2
+    ports:
+      - "25572:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena2:/data
+  arena3:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena3
+    ports:
+      - "25573:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena3:/data
+  arena4:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena4
+    ports:
+      - "25574:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena4:/data
+  arena5:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena5
+    ports:
+      - "25575:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena5:/data
+  arena6:
+    <<: *common
+    profiles: ["arena"]
+    container_name: arena6
+    ports:
+      - "25576:25565"
+    environment:
+      <<: *env
+      MODE: "survival"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      MEMORY: "1500M"
+    volumes:
+      - arena6:/data
+
+volumes:
+  mcdata:
+  mcdata-creative:
+  arena1:
+  arena2:
+  arena3:
+  arena4:
+  arena5:
+  arena6:

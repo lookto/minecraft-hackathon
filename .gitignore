@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+# per-round bot and server logs of the PvP arena (rounds.jsonl and league.* next to it are kept)
+results/pvp/rounds/
+results/pvp/arena-state.json
