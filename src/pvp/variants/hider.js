@@ -10,7 +10,7 @@ const params = {
   huntAfter: 600, // seconds since the start; 0 = the clock never triggers
   huntGear: ['iron_sword', 'shield'], // hunt once all of these are owned; [] = gear never triggers
   huntArmour: 0, // ... and at least this many armour pieces are worn
-  huntWhenOthers: 1, // hunt when at most this many OTHER players are alive; -1 = never
+  huntWhenOthers: -1, // hunt when at most this many OTHER players are alive; -1 = never (league: "gear or 10 min" alone scored best, 0.87)
   // --- while hiding ---
   gearList: ['shield', 'iron_sword', 'iron_helmet', 'iron_boots', 'iron_chestplate', 'bucket'], // made in this order, as iron is found
   planks: 28, // wood taken underground (shield, fuel, tables)
