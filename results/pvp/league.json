@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T13:39:24.314Z",
+ "generated": "2026-12-05T14:26:46.988Z",
  "all": {
-  "rounds": 80,
+  "rounds": 86,
   "table": [
    {
     "entry": "crit",
@@ -26,6 +26,86 @@
     "medianIronSwordS": null,
     "armourRate": 0,
     "hunt": null
+   },
+   {
+    "entry": "h_gearA_or_t10",
+    "rounds": 3,
+    "wins": 1,
+    "draws": 1,
+    "winRate": 0.3333333333333333,
+    "avgPlace": 2.1666666666666665,
+    "score": 0.8703703703703703,
+    "medianSurvivalS": 957.7,
+    "kills": 1,
+    "killsPerRound": 0.3333333333333333,
+    "avgDamage": 101.5,
+    "deathCauses": [
+     "mob:Zombie x1"
+    ],
+    "killedBy": [],
+    "failures": 0,
+    "medianStoneSwordS": 187.2,
+    "stoneSwordRate": 1,
+    "medianShieldS": 435.3,
+    "shieldRate": 1,
+    "ironSwordRate": 0.6666666666666666,
+    "medianIronSwordS": 423.35,
+    "armourRate": 0,
+    "hunt": {
+     "hunts": 3,
+     "medianHuntStartS": 435.2,
+     "medianToContactS": 85.85,
+     "contacts": 2,
+     "medianToFirstKillS": 43.89999999999998,
+     "huntsWithKill": 1,
+     "killsAfterHunt": 1,
+     "diedHunting": [
+      "mob:Zombie x1"
+     ],
+     "diedHiding": [],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 1
+    }
+   },
+   {
+    "entry": "h_n2",
+    "rounds": 3,
+    "wins": 1,
+    "draws": 1,
+    "winRate": 0.3333333333333333,
+    "avgPlace": 2.3333333333333335,
+    "score": 0.8518518518518517,
+    "medianSurvivalS": 836.8,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 0,
+    "deathCauses": [
+     "disconnect x1"
+    ],
+    "killedBy": [],
+    "failures": 1,
+    "medianStoneSwordS": 187.2,
+    "stoneSwordRate": 1,
+    "medianShieldS": 298.20000000000005,
+    "shieldRate": 0.6666666666666666,
+    "ironSwordRate": 0.6666666666666666,
+    "medianIronSwordS": 396.70000000000005,
+    "armourRate": 0.3333333333333333,
+    "hunt": {
+     "hunts": 2,
+     "medianHuntStartS": 740.1500000000001,
+     "medianToContactS": 40.799999999999955,
+     "contacts": 1,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "disconnect x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 1
+    }
    },
    {
     "entry": "hider",
@@ -126,180 +206,125 @@
     "hunt": null
    },
    {
-    "entry": "h_never",
-    "rounds": 1,
+    "entry": "h_n3",
+    "rounds": 3,
     "wins": 0,
-    "draws": 1,
+    "draws": 0,
     "winRate": 0,
-    "avgPlace": 3.5,
-    "score": 0.7222222222222222,
-    "medianSurvivalS": 300.1,
-    "kills": 0,
-    "killsPerRound": 0,
-    "avgDamage": 0,
-    "deathCauses": [],
+    "avgPlace": 3.6666666666666665,
+    "score": 0.7037037037037036,
+    "medianSurvivalS": 800,
+    "kills": 1,
+    "killsPerRound": 0.3333333333333333,
+    "avgDamage": 40.96666666666667,
+    "deathCauses": [
+     "mob:Creeper x2",
+     "kicked x1"
+    ],
     "killedBy": [],
-    "failures": 0,
-    "medianStoneSwordS": null,
-    "stoneSwordRate": 0,
-    "medianShieldS": null,
-    "shieldRate": 0,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
-    "armourRate": 0,
-    "hunt": {
-     "hunts": 0,
-     "medianHuntStartS": null,
-     "medianToContactS": null,
-     "contacts": 0,
-     "medianToFirstKillS": null,
-     "huntsWithKill": 0,
-     "killsAfterHunt": 0,
-     "diedHunting": [],
-     "diedHiding": [],
-     "drawStillHiding": 1,
-     "drawWhileHunting": 0
-    }
-   },
-   {
-    "entry": "h_gearA",
-    "rounds": 1,
-    "wins": 0,
-    "draws": 1,
-    "winRate": 0,
-    "avgPlace": 3.5,
-    "score": 0.7222222222222222,
-    "medianSurvivalS": 300.1,
-    "kills": 0,
-    "killsPerRound": 0,
-    "avgDamage": 0,
-    "deathCauses": [],
-    "killedBy": [],
-    "failures": 0,
-    "medianStoneSwordS": null,
-    "stoneSwordRate": 0,
-    "medianShieldS": null,
-    "shieldRate": 0,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
-    "armourRate": 0,
-    "hunt": {
-     "hunts": 0,
-     "medianHuntStartS": null,
-     "medianToContactS": null,
-     "contacts": 0,
-     "medianToFirstKillS": null,
-     "huntsWithKill": 0,
-     "killsAfterHunt": 0,
-     "diedHunting": [],
-     "diedHiding": [],
-     "drawStillHiding": 1,
-     "drawWhileHunting": 0
-    }
-   },
-   {
-    "entry": "h_t2",
-    "rounds": 1,
-    "wins": 0,
-    "draws": 1,
-    "winRate": 0,
-    "avgPlace": 3.5,
-    "score": 0.7222222222222222,
-    "medianSurvivalS": 300.1,
-    "kills": 0,
-    "killsPerRound": 0,
-    "avgDamage": 30,
-    "deathCauses": [],
-    "killedBy": [],
-    "failures": 0,
-    "medianStoneSwordS": 177.1,
+    "failures": 1,
+    "medianStoneSwordS": 180,
     "stoneSwordRate": 1,
-    "medianShieldS": null,
-    "shieldRate": 0,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
+    "medianShieldS": 275.1,
+    "shieldRate": 1,
+    "ironSwordRate": 0.6666666666666666,
+    "medianIronSwordS": 321.70000000000005,
     "armourRate": 0,
     "hunt": {
-     "hunts": 1,
-     "medianHuntStartS": 177.4,
+     "hunts": 2,
+     "medianHuntStartS": 591.0999999999999,
      "medianToContactS": 0,
      "contacts": 1,
-     "medianToFirstKillS": null,
-     "huntsWithKill": 0,
-     "killsAfterHunt": 0,
-     "diedHunting": [],
-     "diedHiding": [],
+     "medianToFirstKillS": 257.1,
+     "huntsWithKill": 1,
+     "killsAfterHunt": 1,
+     "diedHunting": [
+      "mob:Creeper x2"
+     ],
+     "diedHiding": [
+      "kicked x1"
+     ],
      "drawStillHiding": 0,
-     "drawWhileHunting": 1
-    }
-   },
-   {
-    "entry": "h_n3",
-    "rounds": 1,
-    "wins": 0,
-    "draws": 1,
-    "winRate": 0,
-    "avgPlace": 3.5,
-    "score": 0.7222222222222222,
-    "medianSurvivalS": 300.1,
-    "kills": 0,
-    "killsPerRound": 0,
-    "avgDamage": 0,
-    "deathCauses": [],
-    "killedBy": [],
-    "failures": 0,
-    "medianStoneSwordS": 189.1,
-    "stoneSwordRate": 1,
-    "medianShieldS": 284.1,
-    "shieldRate": 1,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
-    "armourRate": 0,
-    "hunt": {
-     "hunts": 0,
-     "medianHuntStartS": null,
-     "medianToContactS": null,
-     "contacts": 0,
-     "medianToFirstKillS": null,
-     "huntsWithKill": 0,
-     "killsAfterHunt": 0,
-     "diedHunting": [],
-     "diedHiding": [],
-     "drawStillHiding": 1,
      "drawWhileHunting": 0
     }
    },
    {
     "entry": "iron_shield",
-    "rounds": 7,
+    "rounds": 13,
     "wins": 0,
-    "draws": 2,
+    "draws": 3,
     "winRate": 0,
-    "avgPlace": 3.4285714285714284,
-    "score": 0.6643990929705215,
-    "medianSurvivalS": 426.1,
-    "kills": 3,
-    "killsPerRound": 0.42857142857142855,
-    "avgDamage": 34.75714285714286,
+    "avgPlace": 3.4615384615384617,
+    "score": 0.691086691086691,
+    "medianSurvivalS": 679.6,
+    "kills": 6,
+    "killsPerRound": 0.46153846153846156,
+    "avgDamage": 55.95384615384616,
     "deathCauses": [
-     "player x3",
-     "mob:Skeleton x1",
-     "mob:Drowned x1"
+     "player x5",
+     "mob:Skeleton x3",
+     "mob:Drowned x1",
+     "mob:Spider x1"
     ],
     "killedBy": [
+     "fists x2",
      "opportunist x1",
      "hider x1",
-     "fists x1"
+     "h_n3 x1"
     ],
     "failures": 0,
-    "medianStoneSwordS": 128.1,
-    "stoneSwordRate": 0.7142857142857143,
-    "medianShieldS": 265.25,
-    "shieldRate": 0.5714285714285714,
-    "ironSwordRate": 0.42857142857142855,
-    "medianIronSwordS": 381.5,
+    "medianStoneSwordS": 139.05,
+    "stoneSwordRate": 0.7692307692307693,
+    "medianShieldS": 262.4,
+    "shieldRate": 0.38461538461538464,
+    "ironSwordRate": 0.38461538461538464,
+    "medianIronSwordS": 340.3,
     "armourRate": 0,
     "hunt": null
+   },
+   {
+    "entry": "h_gearA",
+    "rounds": 3,
+    "wins": 0,
+    "draws": 1,
+    "winRate": 0,
+    "avgPlace": 4.333333333333333,
+    "score": 0.6296296296296297,
+    "medianSurvivalS": 945.3,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 26.433333333333334,
+    "deathCauses": [
+     "mob:Zombie x1",
+     "player x1"
+    ],
+    "killedBy": [
+     "wood_rush x1"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": 271.3,
+    "stoneSwordRate": 0.3333333333333333,
+    "medianShieldS": 361.3,
+    "shieldRate": 0.3333333333333333,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "mob:Zombie x1",
+      "player:wood_rush x1"
+     ],
+     "drawStillHiding": 1,
+     "drawWhileHunting": 0
+    }
    },
    {
     "entry": "reach45",
@@ -330,28 +355,156 @@
     "hunt": null
    },
    {
-    "entry": "runner",
-    "rounds": 7,
+    "entry": "h_never",
+    "rounds": 2,
+    "wins": 0,
+    "draws": 0,
+    "winRate": 0,
+    "avgPlace": 4.5,
+    "score": 0.6111111111111112,
+    "medianSurvivalS": 457.45,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 0,
+    "deathCauses": [
+     "mob:Creeper x1",
+     "drowned x1"
+    ],
+    "killedBy": [],
+    "failures": 0,
+    "medianStoneSwordS": 173,
+    "stoneSwordRate": 0.5,
+    "medianShieldS": 263.1,
+    "shieldRate": 0.5,
+    "ironSwordRate": 0.5,
+    "medianIronSwordS": 372.3,
+    "armourRate": 0.5,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "mob:Creeper x1",
+      "drowned x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
+   },
+   {
+    "entry": "h_n1",
+    "rounds": 3,
+    "wins": 1,
+    "draws": 0,
+    "winRate": 0.3333333333333333,
+    "avgPlace": 4.666666666666667,
+    "score": 0.5925925925925926,
+    "medianSurvivalS": 454.5,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 10.666666666666666,
+    "deathCauses": [
+     "player x2",
+     "disconnect x1"
+    ],
+    "killedBy": [
+     "fists x1",
+     "h_gearA_or_t10 x1"
+    ],
+    "failures": 1,
+    "medianStoneSwordS": 228.14999999999998,
+    "stoneSwordRate": 0.6666666666666666,
+    "medianShieldS": 328.29999999999995,
+    "shieldRate": 0.6666666666666666,
+    "ironSwordRate": 0.6666666666666666,
+    "medianIronSwordS": 402.9,
+    "armourRate": 0,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "player:fists x1",
+      "player:h_gearA_or_t10 x1",
+      "disconnect x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
+   },
+   {
+    "entry": "opportunist",
+    "rounds": 13,
     "wins": 0,
     "draws": 3,
     "winRate": 0,
-    "avgPlace": 3.9285714285714284,
-    "score": 0.5929705215419502,
-    "medianSurvivalS": 300.1,
-    "kills": 2,
-    "killsPerRound": 0.2857142857142857,
-    "avgDamage": 44.685714285714276,
+    "avgPlace": 4.346153846153846,
+    "score": 0.5879120879120878,
+    "medianSurvivalS": 330.4,
+    "kills": 9,
+    "killsPerRound": 0.6923076923076923,
+    "avgDamage": 21.99230769230769,
     "deathCauses": [
-     "player x4"
+     "player x7",
+     "mob:Polar Bear x1",
+     "fire x1",
+     "disconnect x1"
     ],
     "killedBy": [
+     "fists x2",
      "sword_rush x2",
+     "hider x1",
      "iron_shield x1",
-     "fists x1"
+     "wood_rush x1"
     ],
-    "failures": 0,
-    "medianStoneSwordS": 120.15,
-    "stoneSwordRate": 0.8571428571428571,
+    "failures": 1,
+    "medianStoneSwordS": 79.1,
+    "stoneSwordRate": 0.6153846153846154,
+    "medianShieldS": 434.2,
+    "shieldRate": 0.07692307692307693,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": null
+   },
+   {
+    "entry": "runner",
+    "rounds": 13,
+    "wins": 0,
+    "draws": 2,
+    "winRate": 0,
+    "avgPlace": 4.384615384615385,
+    "score": 0.5799755799755801,
+    "medianSurvivalS": 397,
+    "kills": 4,
+    "killsPerRound": 0.3076923076923077,
+    "avgDamage": 44.91538461538461,
+    "deathCauses": [
+     "player x7",
+     "mob:Polar Bear x1",
+     "lava x1",
+     "mob:Zombie x1",
+     "disconnect x1"
+    ],
+    "killedBy": [
+     "iron_shield x3",
+     "sword_rush x2",
+     "fists x1",
+     "wood_rush x1"
+    ],
+    "failures": 1,
+    "medianStoneSwordS": 121.1,
+    "stoneSwordRate": 0.9230769230769231,
     "medianShieldS": null,
     "shieldRate": 0,
     "ironSwordRate": 0,
@@ -360,36 +513,48 @@
     "hunt": null
    },
    {
-    "entry": "opportunist",
-    "rounds": 7,
-    "wins": 0,
-    "draws": 1,
-    "winRate": 0,
-    "avgPlace": 4.357142857142857,
-    "score": 0.5521541950113378,
-    "medianSurvivalS": 140.7,
-    "kills": 3,
-    "killsPerRound": 0.42857142857142855,
-    "avgDamage": 29.41428571428571,
+    "entry": "h_t10",
+    "rounds": 3,
+    "wins": 1,
+    "draws": 0,
+    "winRate": 0.3333333333333333,
+    "avgPlace": 5,
+    "score": 0.5555555555555556,
+    "medianSurvivalS": 549.7,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 9.333333333333334,
     "deathCauses": [
-     "player x6"
+     "player x1",
+     "mob:Creeper x1"
     ],
     "killedBy": [
-     "sword_rush x2",
-     "fists x1",
-     "hider x1",
-     "iron_shield x1",
-     "wood_rush x1"
+     "fists x1"
     ],
     "failures": 0,
-    "medianStoneSwordS": 72,
-    "stoneSwordRate": 0.7142857142857143,
-    "medianShieldS": 434.2,
-    "shieldRate": 0.14285714285714285,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
-    "armourRate": 0,
-    "hunt": null
+    "medianStoneSwordS": 191.05,
+    "stoneSwordRate": 0.6666666666666666,
+    "medianShieldS": 254.14999999999998,
+    "shieldRate": 0.6666666666666666,
+    "ironSwordRate": 0.6666666666666666,
+    "medianIronSwordS": 330.65,
+    "armourRate": 0.3333333333333333,
+    "hunt": {
+     "hunts": 1,
+     "medianHuntStartS": 600.2,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "player:fists x1",
+      "mob:Creeper x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
    },
    {
     "entry": "strafe",
@@ -420,63 +585,162 @@
     "hunt": null
    },
    {
-    "entry": "sword_rush",
-    "rounds": 10,
+    "entry": "h_t4",
+    "rounds": 2,
     "wins": 0,
     "draws": 0,
     "winRate": 0,
-    "avgPlace": 5,
-    "score": 0.45714285714285713,
-    "medianSurvivalS": 78.45,
-    "kills": 15,
-    "killsPerRound": 1.5,
-    "avgDamage": 67.31,
+    "avgPlace": 6,
+    "score": 0.4444444444444444,
+    "medianSurvivalS": 352.9,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 2.5,
     "deathCauses": [
-     "player x9",
-     "mob:Drowned x1"
+     "drowned x1",
+     "player x1"
     ],
     "killedBy": [
-     "sword_rush x2",
-     "opportunist x2",
-     "fists x2",
-     "hider x1",
-     "runner x1",
-     "wood_rush x1"
+     "iron_shield x1"
     ],
     "failures": 0,
-    "medianStoneSwordS": 76,
+    "medianStoneSwordS": 195.1,
     "stoneSwordRate": 0.5,
     "medianShieldS": null,
     "shieldRate": 0,
     "ironSwordRate": 0,
     "medianIronSwordS": null,
     "armourRate": 0,
-    "hunt": null
+    "hunt": {
+     "hunts": 2,
+     "medianHuntStartS": 324.35,
+     "medianToContactS": 0,
+     "contacts": 2,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [
+      "drowned x1",
+      "player:iron_shield x1"
+     ],
+     "diedHiding": [],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
    },
    {
-    "entry": "fists",
-    "rounds": 10,
+    "entry": "h_gearB",
+    "rounds": 2,
+    "wins": 0,
+    "draws": 1,
+    "winRate": 0,
+    "avgPlace": 6,
+    "score": 0.4444444444444444,
+    "medianSurvivalS": 613.5,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 76.45,
+    "deathCauses": [
+     "player x1"
+    ],
+    "killedBy": [
+     "fists x1"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": 152.1,
+    "stoneSwordRate": 0.5,
+    "medianShieldS": 238.1,
+    "shieldRate": 0.5,
+    "ironSwordRate": 0.5,
+    "medianIronSwordS": 339.1,
+    "armourRate": 0.5,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "player:fists x1"
+     ],
+     "drawStillHiding": 1,
+     "drawWhileHunting": 0
+    }
+   },
+   {
+    "entry": "h_t7",
+    "rounds": 2,
     "wins": 0,
     "draws": 0,
     "winRate": 0,
-    "avgPlace": 6,
-    "score": 0.31111111111111106,
-    "medianSurvivalS": 29.45,
-    "kills": 10,
-    "killsPerRound": 1,
-    "avgDamage": 33.22,
+    "avgPlace": 6.5,
+    "score": 0.3888888888888889,
+    "medianSurvivalS": 249.7,
+    "kills": 0,
+    "killsPerRound": 0,
+    "avgDamage": 48,
     "deathCauses": [
-     "player x10"
+     "mob:Zombie x1",
+     "player x1"
     ],
     "killedBy": [
-     "sword_rush x6",
-     "wood_rush x2",
-     "iron_shield x1",
      "fists x1"
     ],
     "failures": 0,
     "medianStoneSwordS": null,
     "stoneSwordRate": 0,
+    "medianShieldS": null,
+    "shieldRate": 0,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "mob:Zombie x1",
+      "player:fists x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
+   },
+   {
+    "entry": "sword_rush",
+    "rounds": 16,
+    "wins": 0,
+    "draws": 0,
+    "winRate": 0,
+    "avgPlace": 6.375,
+    "score": 0.3412698412698412,
+    "medianSurvivalS": 45.349999999999994,
+    "kills": 16,
+    "killsPerRound": 1,
+    "avgDamage": 52.4,
+    "deathCauses": [
+     "player x15",
+     "mob:Drowned x1"
+    ],
+    "killedBy": [
+     "wood_rush x6",
+     "sword_rush x2",
+     "opportunist x2",
+     "fists x2",
+     "runner x2",
+     "hider x1"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": 70.05,
+    "stoneSwordRate": 0.375,
     "medianShieldS": null,
     "shieldRate": 0,
     "ironSwordRate": 0,
@@ -514,6 +778,83 @@
     "hunt": null
    },
    {
+    "entry": "fists",
+    "rounds": 16,
+    "wins": 0,
+    "draws": 0,
+    "winRate": 0,
+    "avgPlace": 6.75,
+    "score": 0.2777777777777778,
+    "medianSurvivalS": 33.35,
+    "kills": 16,
+    "killsPerRound": 1,
+    "avgDamage": 33.8125,
+    "deathCauses": [
+     "player x16"
+    ],
+    "killedBy": [
+     "sword_rush x6",
+     "wood_rush x5",
+     "opportunist x2",
+     "iron_shield x1",
+     "fists x1",
+     "h_t14 x1"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": null,
+    "stoneSwordRate": 0,
+    "medianShieldS": null,
+    "shieldRate": 0,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": null
+   },
+   {
+    "entry": "h_t14",
+    "rounds": 2,
+    "wins": 0,
+    "draws": 0,
+    "winRate": 0,
+    "avgPlace": 7.5,
+    "score": 0.2777777777777778,
+    "medianSurvivalS": 96.5,
+    "kills": 1,
+    "killsPerRound": 0.5,
+    "avgDamage": 24.65,
+    "deathCauses": [
+     "mob:Skeleton x1",
+     "player x1"
+    ],
+    "killedBy": [
+     "opportunist x1"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": null,
+    "stoneSwordRate": 0,
+    "medianShieldS": null,
+    "shieldRate": 0,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": {
+     "hunts": 0,
+     "medianHuntStartS": null,
+     "medianToContactS": null,
+     "contacts": 0,
+     "medianToFirstKillS": null,
+     "huntsWithKill": 0,
+     "killsAfterHunt": 0,
+     "diedHunting": [],
+     "diedHiding": [
+      "mob:Skeleton x1",
+      "player:opportunist x1"
+     ],
+     "drawStillHiding": 0,
+     "drawWhileHunting": 0
+    }
+   },
+   {
     "entry": "plain",
     "rounds": 20,
     "wins": 5,
@@ -535,6 +876,38 @@
     "failures": 0,
     "medianStoneSwordS": 1,
     "stoneSwordRate": 1,
+    "medianShieldS": null,
+    "shieldRate": 0,
+    "ironSwordRate": 0,
+    "medianIronSwordS": null,
+    "armourRate": 0,
+    "hunt": null
+   },
+   {
+    "entry": "wood_rush",
+    "rounds": 13,
+    "wins": 0,
+    "draws": 0,
+    "winRate": 0,
+    "avgPlace": 7,
+    "score": 0.24053724053724054,
+    "medianSurvivalS": 49.3,
+    "kills": 14,
+    "killsPerRound": 1.0769230769230769,
+    "avgDamage": 44.97692307692307,
+    "deathCauses": [
+     "player x12",
+     "mob:Silverfish x1"
+    ],
+    "killedBy": [
+     "sword_rush x4",
+     "fists x3",
+     "opportunist x3",
+     "runner x2"
+    ],
+    "failures": 0,
+    "medianStoneSwordS": 71.55,
+    "stoneSwordRate": 0.46153846153846156,
     "medianShieldS": null,
     "shieldRate": 0,
     "ironSwordRate": 0,
@@ -569,36 +942,6 @@
     "medianIronSwordS": null,
     "armourRate": 0,
     "hunt": null
-   },
-   {
-    "entry": "wood_rush",
-    "rounds": 7,
-    "wins": 0,
-    "draws": 0,
-    "winRate": 0,
-    "avgPlace": 7.285714285714286,
-    "score": 0.12925170068027209,
-    "medianSurvivalS": 22.4,
-    "kills": 4,
-    "killsPerRound": 0.5714285714285714,
-    "avgDamage": 39.32857142857143,
-    "deathCauses": [
-     "player x7"
-    ],
-    "killedBy": [
-     "fists x3",
-     "sword_rush x3",
-     "runner x1"
-    ],
-    "failures": 0,
-    "medianStoneSwordS": 108.1,
-    "stoneSwordRate": 0.14285714285714285,
-    "medianShieldS": null,
-    "shieldRate": 0,
-    "ironSwordRate": 0,
-    "medianIronSwordS": null,
-    "armourRate": 0,
-    "hunt": null
    }
   ],
   "h2h": {
@@ -626,9 +969,9 @@
    },
    "iron_shield": {
     "opportunist": {
-     "better": 4,
-     "worse": 2,
-     "tie": 1,
+     "better": 7,
+     "worse": 4,
+     "tie": 2,
      "kills": 1
     },
     "hider": {
@@ -638,59 +981,101 @@
      "kills": 0
     },
     "runner": {
-     "better": 4,
-     "worse": 2,
-     "tie": 1,
-     "kills": 1
+     "better": 10,
+     "worse": 3,
+     "tie": 0,
+     "kills": 3
     },
     "wood_rush": {
-     "better": 7,
-     "worse": 0,
+     "better": 12,
+     "worse": 1,
      "tie": 0,
      "kills": 0
     },
     "fists": {
-     "better": 8,
-     "worse": 2,
+     "better": 13,
+     "worse": 3,
      "tie": 0,
      "kills": 1
     },
     "sword_rush": {
-     "better": 7,
+     "better": 13,
      "worse": 3,
      "tie": 0,
      "kills": 0
     },
-    "h_never": {
-     "better": 0,
+    "h_t10": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
+     "better": 2,
      "worse": 0,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_n1": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 2,
+     "tie": 1,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 1,
+     "worse": 1,
      "tie": 1,
      "kills": 0
     },
     "h_gearA": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
+    "h_never": {
+     "better": 2,
      "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "h_n3": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "tie": 0,
      "kills": 0
     }
    },
    "opportunist": {
     "iron_shield": {
-     "better": 2,
-     "worse": 4,
-     "tie": 1,
+     "better": 4,
+     "worse": 7,
+     "tie": 2,
      "kills": 1
     },
     "hider": {
@@ -700,50 +1085,92 @@
      "kills": 0
     },
     "runner": {
-     "better": 3,
-     "worse": 4,
+     "better": 5,
+     "worse": 8,
      "tie": 0,
      "kills": 0
     },
     "wood_rush": {
-     "better": 6,
-     "worse": 1,
-     "tie": 0,
-     "kills": 0
-    },
-    "fists": {
-     "better": 8,
+     "better": 11,
      "worse": 2,
      "tie": 0,
-     "kills": 0
+     "kills": 3
     },
-    "sword_rush": {
-     "better": 7,
+    "fists": {
+     "better": 13,
      "worse": 3,
      "tie": 0,
      "kills": 2
     },
-    "h_never": {
-     "better": 0,
+    "sword_rush": {
+     "better": 12,
+     "worse": 4,
+     "tie": 0,
+     "kills": 2
+    },
+    "h_t10": {
+     "better": 2,
      "worse": 1,
      "tie": 0,
      "kills": 0
     },
-    "h_gearA": {
-     "better": 0,
+    "h_t4": {
+     "better": 1,
      "worse": 1,
      "tie": 0,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
-     "worse": 1,
+    "h_n1": {
+     "better": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
     "h_n3": {
-     "better": 0,
+     "better": 2,
      "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 0,
+     "tie": 1,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 1,
+     "worse": 1,
+     "tie": 1,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 1,
+     "worse": 1,
+     "tie": 1,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 0,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     }
@@ -788,14 +1215,14 @@
    },
    "runner": {
     "iron_shield": {
-     "better": 2,
-     "worse": 4,
-     "tie": 1,
+     "better": 3,
+     "worse": 10,
+     "tie": 0,
      "kills": 0
     },
     "opportunist": {
-     "better": 4,
-     "worse": 3,
+     "better": 8,
+     "worse": 5,
      "tie": 0,
      "kills": 0
     },
@@ -806,58 +1233,100 @@
      "kills": 0
     },
     "wood_rush": {
-     "better": 6,
-     "worse": 1,
+     "better": 11,
+     "worse": 2,
      "tie": 0,
-     "kills": 1
+     "kills": 2
     },
     "fists": {
-     "better": 8,
+     "better": 14,
      "worse": 2,
      "tie": 0,
      "kills": 0
     },
     "sword_rush": {
-     "better": 6,
+     "better": 12,
      "worse": 4,
      "tie": 0,
-     "kills": 1
+     "kills": 2
     },
-    "h_never": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+    "h_t10": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
-    "h_gearA": {
-     "better": 0,
+    "h_t4": {
+     "better": 2,
      "worse": 0,
-     "tie": 1,
+     "tie": 0,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+    "h_n1": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
     "h_n3": {
      "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 2,
      "worse": 0,
-     "tie": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     }
    },
    "wood_rush": {
     "iron_shield": {
-     "better": 0,
-     "worse": 7,
+     "better": 1,
+     "worse": 12,
      "tie": 0,
      "kills": 0
     },
     "opportunist": {
-     "better": 1,
-     "worse": 6,
+     "better": 2,
+     "worse": 11,
      "tie": 0,
      "kills": 1
     },
@@ -868,43 +1337,85 @@
      "kills": 0
     },
     "runner": {
-     "better": 1,
-     "worse": 6,
-     "tie": 0,
-     "kills": 0
-    },
-    "fists": {
-     "better": 3,
-     "worse": 7,
-     "tie": 0,
-     "kills": 2
-    },
-    "sword_rush": {
-     "better": 1,
-     "worse": 9,
+     "better": 2,
+     "worse": 11,
      "tie": 0,
      "kills": 1
     },
-    "h_never": {
-     "better": 0,
-     "worse": 1,
+    "fists": {
+     "better": 7,
+     "worse": 9,
+     "tie": 0,
+     "kills": 5
+    },
+    "sword_rush": {
+     "better": 6,
+     "worse": 10,
+     "tie": 0,
+     "kills": 6
+    },
+    "h_t10": {
+     "better": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
-    "h_gearA": {
+    "h_t4": {
      "better": 0,
-     "worse": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
+    "h_n1": {
+     "better": 2,
      "worse": 1,
      "tie": 0,
      "kills": 0
     },
     "h_n3": {
      "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_never": {
+     "better": 1,
      "worse": 1,
      "tie": 0,
      "kills": 0
@@ -912,16 +1423,16 @@
    },
    "fists": {
     "iron_shield": {
-     "better": 2,
-     "worse": 8,
+     "better": 3,
+     "worse": 13,
      "tie": 0,
-     "kills": 1
+     "kills": 2
     },
     "opportunist": {
-     "better": 2,
-     "worse": 8,
+     "better": 3,
+     "worse": 13,
      "tie": 0,
-     "kills": 1
+     "kills": 2
     },
     "hider": {
      "better": 2,
@@ -931,43 +1442,85 @@
     },
     "runner": {
      "better": 2,
-     "worse": 8,
+     "worse": 14,
      "tie": 0,
      "kills": 1
     },
     "wood_rush": {
-     "better": 7,
-     "worse": 3,
+     "better": 9,
+     "worse": 7,
      "tie": 0,
      "kills": 3
     },
     "sword_rush": {
-     "better": 4,
-     "worse": 9,
+     "better": 7,
+     "worse": 12,
      "tie": 0,
      "kills": 2
     },
-    "h_never": {
+    "h_t10": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_t4": {
      "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_n3": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 1,
      "worse": 1,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_t14": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 3,
      "tie": 0,
      "kills": 0
     },
     "h_gearA": {
-     "better": 0,
-     "worse": 1,
+     "better": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
-    "h_t2": {
+    "h_never": {
      "better": 0,
-     "worse": 1,
-     "tie": 0,
-     "kills": 0
-    },
-    "h_n3": {
-     "better": 0,
-     "worse": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     }
@@ -975,13 +1528,13 @@
    "sword_rush": {
     "iron_shield": {
      "better": 3,
-     "worse": 7,
+     "worse": 13,
      "tie": 0,
      "kills": 0
     },
     "opportunist": {
-     "better": 3,
-     "worse": 7,
+     "better": 4,
+     "worse": 12,
      "tie": 0,
      "kills": 2
     },
@@ -993,43 +1546,85 @@
     },
     "runner": {
      "better": 4,
-     "worse": 6,
+     "worse": 12,
      "tie": 0,
      "kills": 2
     },
     "wood_rush": {
-     "better": 9,
-     "worse": 1,
+     "better": 10,
+     "worse": 6,
      "tie": 0,
-     "kills": 3
+     "kills": 4
     },
     "fists": {
-     "better": 9,
-     "worse": 4,
+     "better": 12,
+     "worse": 7,
      "tie": 0,
      "kills": 6
     },
-    "h_never": {
+    "h_t10": {
      "better": 0,
-     "worse": 1,
+     "worse": 3,
      "tie": 0,
      "kills": 0
     },
-    "h_gearA": {
+    "h_t4": {
      "better": 0,
-     "worse": 1,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
-    "h_t2": {
+    "h_n1": {
      "better": 0,
-     "worse": 1,
+     "worse": 3,
      "tie": 0,
      "kills": 0
     },
     "h_n3": {
      "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
+     "better": 1,
      "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 0,
+     "worse": 3,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 0,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     }
@@ -1088,168 +1683,234 @@
      "kills": 10
     }
    },
-   "h_never": {
-    "h_gearA": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "h_t2": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "h_n3": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "fists": {
+   "h_t10": {
+    "h_t4": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
-    "sword_rush": {
+    "h_n1": {
      "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 3,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "runner": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
     "opportunist": {
      "better": 1,
-     "worse": 0,
+     "worse": 2,
      "tie": 0,
      "kills": 0
     },
     "iron_shield": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "wood_rush": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     }
    },
-   "h_gearA": {
-    "h_never": {
+   "h_t4": {
+    "h_t10": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "h_n3": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
-     "kills": 0
-    },
-    "fists": {
+    "h_n1": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
+    "h_n3": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
     "sword_rush": {
-     "better": 1,
+     "better": 2,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "runner": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
     "opportunist": {
      "better": 1,
-     "worse": 0,
+     "worse": 1,
      "tie": 0,
      "kills": 0
     },
     "iron_shield": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
     "wood_rush": {
-     "better": 1,
+     "better": 2,
      "worse": 0,
      "tie": 0,
      "kills": 0
-    }
-   },
-   "h_t2": {
-    "h_never": {
+    },
+    "h_gearA_or_t10": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "h_gearA": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_n1": {
+    "h_t10": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "h_n3": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "fists": {
-     "better": 1,
-     "worse": 0,
+     "better": 2,
+     "worse": 1,
      "tie": 0,
      "kills": 0
     },
     "sword_rush": {
-     "better": 1,
+     "better": 3,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "runner": {
-     "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "opportunist": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
-    "iron_shield": {
-     "better": 0,
+    "h_never": {
+     "better": 1,
      "worse": 0,
-     "tie": 1,
+     "tie": 0,
      "kills": 0
     },
-    "wood_rush": {
+    "h_gearA": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
      "better": 1,
      "worse": 0,
      "tie": 0,
@@ -1257,10 +1918,286 @@
     }
    },
    "h_n3": {
+    "h_t10": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 1,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 1
+    },
+    "wood_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_t7": {
+    "h_t14": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
     "h_never": {
      "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_t14": {
+    "h_t7": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 2,
      "worse": 0,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_gearA": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_gearB": {
+    "h_t7": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 0,
+     "worse": 1,
      "tie": 1,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
      "kills": 0
     },
     "h_gearA": {
@@ -1269,43 +2206,339 @@
      "tie": 1,
      "kills": 0
     },
-    "h_t2": {
-     "better": 0,
+    "h_n3": {
+     "better": 1,
      "worse": 0,
-     "tie": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_n2": {
+    "h_t7": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
      "kills": 0
     },
-    "fists": {
+    "h_t14": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "sword_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 1,
+     "worse": 1,
+     "tie": 1,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 2,
+     "worse": 0,
+     "tie": 1,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t10": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA_or_t10": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_gearA_or_t10": {
+    "h_gearA": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
      "better": 1,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "runner": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 1,
+     "worse": 1,
+     "tie": 1,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 1
+    },
+    "h_t7": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t10": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_gearA": {
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_never": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 1,
+     "worse": 1,
+     "tie": 1,
+     "kills": 0
+    },
+    "iron_shield": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "wood_rush": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 2,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 3,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t14": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n3": {
+     "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearB": {
      "better": 0,
      "worse": 0,
      "tie": 1,
      "kills": 0
     },
-    "opportunist": {
+    "h_n1": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n2": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t10": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    }
+   },
+   "h_never": {
+    "h_gearA_or_t10": {
+     "better": 0,
+     "worse": 2,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_gearA": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t4": {
      "better": 1,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "runner": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "opportunist": {
+     "better": 2,
      "worse": 0,
      "tie": 0,
      "kills": 0
     },
     "iron_shield": {
      "better": 0,
-     "worse": 0,
-     "tie": 1,
+     "worse": 2,
+     "tie": 0,
      "kills": 0
     },
     "wood_rush": {
+     "better": 1,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "fists": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "sword_rush": {
+     "better": 2,
+     "worse": 0,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_n1": {
+     "better": 0,
+     "worse": 1,
+     "tie": 0,
+     "kills": 0
+    },
+    "h_t7": {
      "better": 1,
      "worse": 0,
      "tie": 0,
@@ -2440,136 +3673,187 @@
     }
    }
   },
-  "smoke2": {
-   "rounds": 1,
+  "gen1-hunt": {
+   "rounds": 7,
    "table": [
     {
-     "entry": "h_never",
-     "rounds": 1,
-     "wins": 0,
+     "entry": "h_gearA_or_t10",
+     "rounds": 3,
+     "wins": 1,
      "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 0,
-     "deathCauses": [],
+     "winRate": 0.3333333333333333,
+     "avgPlace": 2.1666666666666665,
+     "score": 0.8703703703703703,
+     "medianSurvivalS": 957.7,
+     "kills": 1,
+     "killsPerRound": 0.3333333333333333,
+     "avgDamage": 101.5,
+     "deathCauses": [
+      "mob:Zombie x1"
+     ],
      "killedBy": [],
      "failures": 0,
-     "medianStoneSwordS": null,
-     "stoneSwordRate": 0,
-     "medianShieldS": null,
-     "shieldRate": 0,
-     "ironSwordRate": 0,
-     "medianIronSwordS": null,
-     "armourRate": 0,
-     "hunt": {
-      "hunts": 0,
-      "medianHuntStartS": null,
-      "medianToContactS": null,
-      "contacts": 0,
-      "medianToFirstKillS": null,
-      "huntsWithKill": 0,
-      "killsAfterHunt": 0,
-      "diedHunting": [],
-      "diedHiding": [],
-      "drawStillHiding": 1,
-      "drawWhileHunting": 0
-     }
-    },
-    {
-     "entry": "h_gearA",
-     "rounds": 1,
-     "wins": 0,
-     "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 0,
-     "deathCauses": [],
-     "killedBy": [],
-     "failures": 0,
-     "medianStoneSwordS": null,
-     "stoneSwordRate": 0,
-     "medianShieldS": null,
-     "shieldRate": 0,
-     "ironSwordRate": 0,
-     "medianIronSwordS": null,
-     "armourRate": 0,
-     "hunt": {
-      "hunts": 0,
-      "medianHuntStartS": null,
-      "medianToContactS": null,
-      "contacts": 0,
-      "medianToFirstKillS": null,
-      "huntsWithKill": 0,
-      "killsAfterHunt": 0,
-      "diedHunting": [],
-      "diedHiding": [],
-      "drawStillHiding": 1,
-      "drawWhileHunting": 0
-     }
-    },
-    {
-     "entry": "h_t2",
-     "rounds": 1,
-     "wins": 0,
-     "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 30,
-     "deathCauses": [],
-     "killedBy": [],
-     "failures": 0,
-     "medianStoneSwordS": 177.1,
+     "medianStoneSwordS": 187.2,
      "stoneSwordRate": 1,
-     "medianShieldS": null,
-     "shieldRate": 0,
-     "ironSwordRate": 0,
-     "medianIronSwordS": null,
+     "medianShieldS": 435.3,
+     "shieldRate": 1,
+     "ironSwordRate": 0.6666666666666666,
+     "medianIronSwordS": 423.35,
      "armourRate": 0,
      "hunt": {
-      "hunts": 1,
-      "medianHuntStartS": 177.4,
-      "medianToContactS": 0,
-      "contacts": 1,
-      "medianToFirstKillS": null,
-      "huntsWithKill": 0,
-      "killsAfterHunt": 0,
-      "diedHunting": [],
+      "hunts": 3,
+      "medianHuntStartS": 435.2,
+      "medianToContactS": 85.85,
+      "contacts": 2,
+      "medianToFirstKillS": 43.89999999999998,
+      "huntsWithKill": 1,
+      "killsAfterHunt": 1,
+      "diedHunting": [
+       "mob:Zombie x1"
+      ],
       "diedHiding": [],
       "drawStillHiding": 0,
       "drawWhileHunting": 1
      }
     },
     {
-     "entry": "h_n3",
-     "rounds": 1,
-     "wins": 0,
+     "entry": "h_n2",
+     "rounds": 3,
+     "wins": 1,
      "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
+     "winRate": 0.3333333333333333,
+     "avgPlace": 2.3333333333333335,
+     "score": 0.8518518518518517,
+     "medianSurvivalS": 836.8,
      "kills": 0,
      "killsPerRound": 0,
      "avgDamage": 0,
-     "deathCauses": [],
+     "deathCauses": [
+      "disconnect x1"
+     ],
      "killedBy": [],
-     "failures": 0,
-     "medianStoneSwordS": 189.1,
+     "failures": 1,
+     "medianStoneSwordS": 187.2,
      "stoneSwordRate": 1,
-     "medianShieldS": 284.1,
+     "medianShieldS": 298.20000000000005,
+     "shieldRate": 0.6666666666666666,
+     "ironSwordRate": 0.6666666666666666,
+     "medianIronSwordS": 396.70000000000005,
+     "armourRate": 0.3333333333333333,
+     "hunt": {
+      "hunts": 2,
+      "medianHuntStartS": 740.1500000000001,
+      "medianToContactS": 40.799999999999955,
+      "contacts": 1,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "disconnect x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 1
+     }
+    },
+    {
+     "entry": "iron_shield",
+     "rounds": 7,
+     "wins": 0,
+     "draws": 2,
+     "winRate": 0,
+     "avgPlace": 3.5,
+     "score": 0.7222222222222221,
+     "medianSurvivalS": 874.1,
+     "kills": 3,
+     "killsPerRound": 0.42857142857142855,
+     "avgDamage": 69.15714285714286,
+     "deathCauses": [
+      "player x2",
+      "mob:Skeleton x2",
+      "mob:Spider x1"
+     ],
+     "killedBy": [
+      "h_n3 x1",
+      "fists x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 155.05,
+     "stoneSwordRate": 0.8571428571428571,
+     "medianShieldS": 220.1,
+     "shieldRate": 0.14285714285714285,
+     "ironSwordRate": 0.2857142857142857,
+     "medianIronSwordS": 280.2,
+     "armourRate": 0,
+     "hunt": null
+    },
+    {
+     "entry": "h_n3",
+     "rounds": 3,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 3.6666666666666665,
+     "score": 0.7037037037037036,
+     "medianSurvivalS": 800,
+     "kills": 1,
+     "killsPerRound": 0.3333333333333333,
+     "avgDamage": 40.96666666666667,
+     "deathCauses": [
+      "mob:Creeper x2",
+      "kicked x1"
+     ],
+     "killedBy": [],
+     "failures": 1,
+     "medianStoneSwordS": 180,
+     "stoneSwordRate": 1,
+     "medianShieldS": 275.1,
      "shieldRate": 1,
+     "ironSwordRate": 0.6666666666666666,
+     "medianIronSwordS": 321.70000000000005,
+     "armourRate": 0,
+     "hunt": {
+      "hunts": 2,
+      "medianHuntStartS": 591.0999999999999,
+      "medianToContactS": 0,
+      "contacts": 1,
+      "medianToFirstKillS": 257.1,
+      "huntsWithKill": 1,
+      "killsAfterHunt": 1,
+      "diedHunting": [
+       "mob:Creeper x2"
+      ],
+      "diedHiding": [
+       "kicked x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "h_gearA",
+     "rounds": 3,
+     "wins": 0,
+     "draws": 1,
+     "winRate": 0,
+     "avgPlace": 4.333333333333333,
+     "score": 0.6296296296296297,
+     "medianSurvivalS": 945.3,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 26.433333333333334,
+     "deathCauses": [
+      "mob:Zombie x1",
+      "player x1"
+     ],
+     "killedBy": [
+      "wood_rush x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 271.3,
+     "stoneSwordRate": 0.3333333333333333,
+     "medianShieldS": 361.3,
+     "shieldRate": 0.3333333333333333,
      "ironSwordRate": 0,
      "medianIronSwordS": null,
      "armourRate": 0,
@@ -2582,79 +3866,127 @@
       "huntsWithKill": 0,
       "killsAfterHunt": 0,
       "diedHunting": [],
-      "diedHiding": [],
+      "diedHiding": [
+       "mob:Zombie x1",
+       "player:wood_rush x1"
+      ],
       "drawStillHiding": 1,
       "drawWhileHunting": 0
      }
     },
     {
-     "entry": "runner",
-     "rounds": 1,
-     "wins": 0,
-     "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
-     "kills": 1,
-     "killsPerRound": 1,
-     "avgDamage": 16.5,
-     "deathCauses": [],
-     "killedBy": [],
-     "failures": 0,
-     "medianStoneSwordS": 138,
-     "stoneSwordRate": 1,
-     "medianShieldS": null,
-     "shieldRate": 0,
-     "ironSwordRate": 0,
-     "medianIronSwordS": null,
-     "armourRate": 0,
-     "hunt": null
-    },
-    {
-     "entry": "iron_shield",
-     "rounds": 1,
-     "wins": 0,
-     "draws": 1,
-     "winRate": 0,
-     "avgPlace": 3.5,
-     "score": 0.7222222222222222,
-     "medianSurvivalS": 300.1,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 0,
-     "deathCauses": [],
-     "killedBy": [],
-     "failures": 0,
-     "medianStoneSwordS": 122.1,
-     "stoneSwordRate": 1,
-     "medianShieldS": null,
-     "shieldRate": 0,
-     "ironSwordRate": 0,
-     "medianIronSwordS": null,
-     "armourRate": 0,
-     "hunt": null
-    },
-    {
-     "entry": "wood_rush",
-     "rounds": 1,
+     "entry": "h_never",
+     "rounds": 2,
      "wins": 0,
      "draws": 0,
      "winRate": 0,
-     "avgPlace": 7,
-     "score": 0.3333333333333333,
-     "medianSurvivalS": 248.8,
-     "kills": 3,
-     "killsPerRound": 3,
-     "avgDamage": 82.7,
+     "avgPlace": 4.5,
+     "score": 0.6111111111111112,
+     "medianSurvivalS": 457.45,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 0,
      "deathCauses": [
-      "player x1"
+      "mob:Creeper x1",
+      "drowned x1"
+     ],
+     "killedBy": [],
+     "failures": 0,
+     "medianStoneSwordS": 173,
+     "stoneSwordRate": 0.5,
+     "medianShieldS": 263.1,
+     "shieldRate": 0.5,
+     "ironSwordRate": 0.5,
+     "medianIronSwordS": 372.3,
+     "armourRate": 0.5,
+     "hunt": {
+      "hunts": 0,
+      "medianHuntStartS": null,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "mob:Creeper x1",
+       "drowned x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "h_n1",
+     "rounds": 3,
+     "wins": 1,
+     "draws": 0,
+     "winRate": 0.3333333333333333,
+     "avgPlace": 4.666666666666667,
+     "score": 0.5925925925925926,
+     "medianSurvivalS": 454.5,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 10.666666666666666,
+     "deathCauses": [
+      "player x2",
+      "disconnect x1"
      ],
      "killedBy": [
-      "runner x1"
+      "fists x1",
+      "h_gearA_or_t10 x1"
      ],
-     "failures": 0,
-     "medianStoneSwordS": 108.1,
+     "failures": 1,
+     "medianStoneSwordS": 228.14999999999998,
+     "stoneSwordRate": 0.6666666666666666,
+     "medianShieldS": 328.29999999999995,
+     "shieldRate": 0.6666666666666666,
+     "ironSwordRate": 0.6666666666666666,
+     "medianIronSwordS": 402.9,
+     "armourRate": 0,
+     "hunt": {
+      "hunts": 0,
+      "medianHuntStartS": null,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "player:fists x1",
+       "player:h_gearA_or_t10 x1",
+       "disconnect x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "runner",
+     "rounds": 7,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 4.714285714285714,
+     "score": 0.5873015873015872,
+     "medianSurvivalS": 397,
+     "kills": 3,
+     "killsPerRound": 0.42857142857142855,
+     "avgDamage": 41.08571428571429,
+     "deathCauses": [
+      "player x3",
+      "mob:Polar Bear x1",
+      "lava x1",
+      "mob:Zombie x1",
+      "disconnect x1"
+     ],
+     "killedBy": [
+      "iron_shield x2",
+      "wood_rush x1"
+     ],
+     "failures": 1,
+     "medianStoneSwordS": 149,
      "stoneSwordRate": 1,
      "medianShieldS": null,
      "shieldRate": 0,
@@ -2665,25 +3997,29 @@
     },
     {
      "entry": "opportunist",
-     "rounds": 1,
+     "rounds": 7,
      "wins": 0,
-     "draws": 0,
+     "draws": 2,
      "winRate": 0,
-     "avgPlace": 8,
-     "score": 0.2222222222222222,
-     "medianSurvivalS": 103.9,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 21,
+     "avgPlace": 4.857142857142857,
+     "score": 0.5714285714285714,
+     "medianSurvivalS": 330.4,
+     "kills": 6,
+     "killsPerRound": 0.8571428571428571,
+     "avgDamage": 14.428571428571427,
      "deathCauses": [
-      "player x1"
+      "player x2",
+      "mob:Polar Bear x1",
+      "fire x1",
+      "disconnect x1"
      ],
      "killedBy": [
+      "fists x1",
       "wood_rush x1"
      ],
-     "failures": 0,
-     "medianStoneSwordS": 59,
-     "stoneSwordRate": 1,
+     "failures": 1,
+     "medianStoneSwordS": 88.05,
+     "stoneSwordRate": 0.5714285714285714,
      "medianShieldS": null,
      "shieldRate": 0,
      "ironSwordRate": 0,
@@ -2692,22 +4028,273 @@
      "hunt": null
     },
     {
-     "entry": "fists",
-     "rounds": 1,
+     "entry": "h_t10",
+     "rounds": 3,
+     "wins": 1,
+     "draws": 0,
+     "winRate": 0.3333333333333333,
+     "avgPlace": 5,
+     "score": 0.5555555555555556,
+     "medianSurvivalS": 549.7,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 9.333333333333334,
+     "deathCauses": [
+      "player x1",
+      "mob:Creeper x1"
+     ],
+     "killedBy": [
+      "fists x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 191.05,
+     "stoneSwordRate": 0.6666666666666666,
+     "medianShieldS": 254.14999999999998,
+     "shieldRate": 0.6666666666666666,
+     "ironSwordRate": 0.6666666666666666,
+     "medianIronSwordS": 330.65,
+     "armourRate": 0.3333333333333333,
+     "hunt": {
+      "hunts": 1,
+      "medianHuntStartS": 600.2,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "player:fists x1",
+       "mob:Creeper x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "h_t4",
+     "rounds": 2,
      "wins": 0,
      "draws": 0,
      "winRate": 0,
-     "avgPlace": 9,
-     "score": 0.1111111111111111,
-     "medianSurvivalS": 22.2,
+     "avgPlace": 6,
+     "score": 0.4444444444444444,
+     "medianSurvivalS": 352.9,
      "kills": 0,
      "killsPerRound": 0,
-     "avgDamage": 30,
+     "avgDamage": 2.5,
+     "deathCauses": [
+      "drowned x1",
+      "player x1"
+     ],
+     "killedBy": [
+      "iron_shield x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 195.1,
+     "stoneSwordRate": 0.5,
+     "medianShieldS": null,
+     "shieldRate": 0,
+     "ironSwordRate": 0,
+     "medianIronSwordS": null,
+     "armourRate": 0,
+     "hunt": {
+      "hunts": 2,
+      "medianHuntStartS": 324.35,
+      "medianToContactS": 0,
+      "contacts": 2,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [
+       "drowned x1",
+       "player:iron_shield x1"
+      ],
+      "diedHiding": [],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "h_gearB",
+     "rounds": 2,
+     "wins": 0,
+     "draws": 1,
+     "winRate": 0,
+     "avgPlace": 6,
+     "score": 0.4444444444444444,
+     "medianSurvivalS": 613.5,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 76.45,
      "deathCauses": [
       "player x1"
      ],
      "killedBy": [
-      "wood_rush x1"
+      "fists x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 152.1,
+     "stoneSwordRate": 0.5,
+     "medianShieldS": 238.1,
+     "shieldRate": 0.5,
+     "ironSwordRate": 0.5,
+     "medianIronSwordS": 339.1,
+     "armourRate": 0.5,
+     "hunt": {
+      "hunts": 0,
+      "medianHuntStartS": null,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "player:fists x1"
+      ],
+      "drawStillHiding": 1,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "h_t7",
+     "rounds": 2,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 6.5,
+     "score": 0.3888888888888889,
+     "medianSurvivalS": 249.7,
+     "kills": 0,
+     "killsPerRound": 0,
+     "avgDamage": 48,
+     "deathCauses": [
+      "mob:Zombie x1",
+      "player x1"
+     ],
+     "killedBy": [
+      "fists x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": null,
+     "stoneSwordRate": 0,
+     "medianShieldS": null,
+     "shieldRate": 0,
+     "ironSwordRate": 0,
+     "medianIronSwordS": null,
+     "armourRate": 0,
+     "hunt": {
+      "hunts": 0,
+      "medianHuntStartS": null,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "mob:Zombie x1",
+       "player:fists x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "wood_rush",
+     "rounds": 7,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 6.714285714285714,
+     "score": 0.3650793650793651,
+     "medianSurvivalS": 148.1,
+     "kills": 13,
+     "killsPerRound": 1.8571428571428572,
+     "avgDamage": 56.01428571428572,
+     "deathCauses": [
+      "player x6",
+      "mob:Silverfish x1"
+     ],
+     "killedBy": [
+      "opportunist x3",
+      "runner x2",
+      "sword_rush x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": 71.55,
+     "stoneSwordRate": 0.8571428571428571,
+     "medianShieldS": null,
+     "shieldRate": 0,
+     "ironSwordRate": 0,
+     "medianIronSwordS": null,
+     "armourRate": 0,
+     "hunt": null
+    },
+    {
+     "entry": "h_t14",
+     "rounds": 2,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 7.5,
+     "score": 0.2777777777777778,
+     "medianSurvivalS": 96.5,
+     "kills": 1,
+     "killsPerRound": 0.5,
+     "avgDamage": 24.65,
+     "deathCauses": [
+      "mob:Skeleton x1",
+      "player x1"
+     ],
+     "killedBy": [
+      "opportunist x1"
+     ],
+     "failures": 0,
+     "medianStoneSwordS": null,
+     "stoneSwordRate": 0,
+     "medianShieldS": null,
+     "shieldRate": 0,
+     "ironSwordRate": 0,
+     "medianIronSwordS": null,
+     "armourRate": 0,
+     "hunt": {
+      "hunts": 0,
+      "medianHuntStartS": null,
+      "medianToContactS": null,
+      "contacts": 0,
+      "medianToFirstKillS": null,
+      "huntsWithKill": 0,
+      "killsAfterHunt": 0,
+      "diedHunting": [],
+      "diedHiding": [
+       "mob:Skeleton x1",
+       "player:opportunist x1"
+      ],
+      "drawStillHiding": 0,
+      "drawWhileHunting": 0
+     }
+    },
+    {
+     "entry": "fists",
+     "rounds": 7,
+     "wins": 0,
+     "draws": 0,
+     "winRate": 0,
+     "avgPlace": 8.142857142857142,
+     "score": 0.2063492063492063,
+     "medianSurvivalS": 37.4,
+     "kills": 6,
+     "killsPerRound": 0.8571428571428571,
+     "avgDamage": 34.114285714285714,
+     "deathCauses": [
+      "player x7"
+     ],
+     "killedBy": [
+      "wood_rush x4",
+      "opportunist x2",
+      "h_t14 x1"
      ],
      "failures": 0,
      "medianStoneSwordS": null,
@@ -2721,25 +4308,26 @@
     },
     {
      "entry": "sword_rush",
-     "rounds": 1,
+     "rounds": 7,
      "wins": 0,
      "draws": 0,
      "winRate": 0,
-     "avgPlace": 10,
-     "score": 0,
-     "medianSurvivalS": 21.4,
-     "kills": 0,
-     "killsPerRound": 0,
-     "avgDamage": 34,
+     "avgPlace": 8.857142857142858,
+     "score": 0.12698412698412698,
+     "medianSurvivalS": 31.9,
+     "kills": 1,
+     "killsPerRound": 0.14285714285714285,
+     "avgDamage": 28.471428571428568,
      "deathCauses": [
-      "player x1"
+      "player x7"
      ],
      "killedBy": [
-      "wood_rush x1"
+      "wood_rush x6",
+      "runner x1"
      ],
      "failures": 0,
-     "medianStoneSwordS": null,
-     "stoneSwordRate": 0,
+     "medianStoneSwordS": 64.1,
+     "stoneSwordRate": 0.14285714285714285,
      "medianShieldS": null,
      "shieldRate": 0,
      "ironSwordRate": 0,
@@ -2749,168 +4337,234 @@
     }
    ],
    "h2h": {
-    "h_never": {
-     "h_gearA": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
-      "kills": 0
-     },
-     "h_t2": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
-      "kills": 0
-     },
-     "h_n3": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
-      "kills": 0
-     },
-     "fists": {
+    "h_t10": {
+     "h_t4": {
       "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
-     "sword_rush": {
+     "h_n1": {
       "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 3,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "runner": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
      "opportunist": {
       "better": 1,
-      "worse": 0,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      },
      "iron_shield": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "wood_rush": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
       "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 0
      }
     },
-    "h_gearA": {
-     "h_never": {
+    "h_t4": {
+     "h_t10": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
-     "h_t2": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
-      "kills": 0
-     },
-     "h_n3": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
-      "kills": 0
-     },
-     "fists": {
+     "h_n1": {
       "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
+     "h_n3": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
      "sword_rush": {
-      "better": 1,
+      "better": 2,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "runner": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
      "opportunist": {
       "better": 1,
-      "worse": 0,
+      "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "iron_shield": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
      "wood_rush": {
-      "better": 1,
+      "better": 2,
       "worse": 0,
       "tie": 0,
       "kills": 0
-     }
-    },
-    "h_t2": {
-     "h_never": {
+     },
+     "h_gearA_or_t10": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "h_gearA": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_n1": {
+     "h_t10": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t4": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "h_n3": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 1,
-      "worse": 0,
+      "better": 2,
+      "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "sword_rush": {
-      "better": 1,
+      "better": 3,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "runner": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "opportunist": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t7": {
       "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
-     "iron_shield": {
-      "better": 0,
+     "h_never": {
+      "better": 1,
       "worse": 0,
-      "tie": 1,
+      "tie": 0,
       "kills": 0
      },
-     "wood_rush": {
+     "h_gearA": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
       "better": 1,
       "worse": 0,
       "tie": 0,
@@ -2918,355 +4572,809 @@
      }
     },
     "h_n3": {
-     "h_never": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+     "h_t10": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
-     "h_gearA": {
-      "better": 0,
+     "h_t4": {
+      "better": 1,
       "worse": 0,
-      "tie": 1,
+      "tie": 0,
       "kills": 0
      },
-     "h_t2": {
-      "better": 0,
+     "h_n1": {
+      "better": 1,
       "worse": 0,
-      "tie": 1,
+      "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 1,
+      "better": 3,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "sword_rush": {
-      "better": 1,
+      "better": 3,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "runner": {
-      "better": 0,
+      "better": 3,
       "worse": 0,
-      "tie": 1,
+      "tie": 0,
       "kills": 0
      },
      "opportunist": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 1
+     },
+     "wood_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
       "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
-     "iron_shield": {
+     "h_gearA": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
-     "wood_rush": {
-      "better": 1,
-      "worse": 0,
+     "h_gearB": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 1,
       "tie": 0,
       "kills": 0
      }
     },
     "fists": {
-     "h_never": {
+     "h_t10": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_t4": {
       "better": 0,
-      "worse": 1,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      },
-     "h_gearA": {
-      "better": 0,
-      "worse": 1,
+     "h_n1": {
+      "better": 1,
+      "worse": 2,
       "tie": 0,
-      "kills": 0
-     },
-     "h_t2": {
-      "better": 0,
-      "worse": 1,
-      "tie": 0,
-      "kills": 0
+      "kills": 1
      },
      "h_n3": {
       "better": 0,
-      "worse": 1,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
      "sword_rush": {
-      "better": 1,
-      "worse": 0,
+      "better": 4,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
      "runner": {
       "better": 0,
-      "worse": 1,
+      "worse": 7,
       "tie": 0,
       "kills": 0
      },
      "opportunist": {
-      "better": 0,
-      "worse": 1,
+      "better": 1,
+      "worse": 6,
       "tie": 0,
-      "kills": 0
+      "kills": 1
      },
      "iron_shield": {
-      "better": 0,
-      "worse": 1,
+      "better": 1,
+      "worse": 6,
+      "tie": 0,
+      "kills": 1
+     },
+     "wood_rush": {
+      "better": 2,
+      "worse": 5,
       "tie": 0,
       "kills": 0
      },
-     "wood_rush": {
-      "better": 0,
+     "h_t7": {
+      "better": 1,
       "worse": 1,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_t14": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 0,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      }
     },
     "sword_rush": {
-     "h_never": {
+     "h_t10": {
       "better": 0,
-      "worse": 1,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
-     "h_gearA": {
+     "h_t4": {
       "better": 0,
-      "worse": 1,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      },
-     "h_t2": {
+     "h_n1": {
       "better": 0,
-      "worse": 1,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
      "h_n3": {
       "better": 0,
-      "worse": 1,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 0,
-      "worse": 1,
+      "better": 3,
+      "worse": 4,
       "tie": 0,
       "kills": 0
      },
      "runner": {
       "better": 0,
-      "worse": 1,
+      "worse": 7,
       "tie": 0,
       "kills": 0
      },
      "opportunist": {
-      "better": 0,
-      "worse": 1,
+      "better": 1,
+      "worse": 6,
       "tie": 0,
       "kills": 0
      },
      "iron_shield": {
       "better": 0,
-      "worse": 1,
+      "worse": 7,
       "tie": 0,
       "kills": 0
      },
      "wood_rush": {
-      "better": 0,
+      "better": 1,
+      "worse": 6,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_t7": {
+      "better": 1,
       "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 0,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      }
     },
     "runner": {
-     "h_never": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+     "h_t10": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
-     "h_gearA": {
-      "better": 0,
+     "h_t4": {
+      "better": 2,
       "worse": 0,
-      "tie": 1,
+      "tie": 0,
       "kills": 0
      },
-     "h_t2": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+     "h_n1": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
      "h_n3": {
       "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "worse": 3,
+      "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 1,
+      "better": 7,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "sword_rush": {
-      "better": 1,
+      "better": 7,
       "worse": 0,
       "tie": 0,
-      "kills": 0
+      "kills": 1
      },
      "opportunist": {
-      "better": 1,
-      "worse": 0,
+      "better": 5,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      },
      "iron_shield": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "better": 1,
+      "worse": 6,
+      "tie": 0,
       "kills": 0
      },
      "wood_rush": {
+      "better": 6,
+      "worse": 1,
+      "tie": 0,
+      "kills": 2
+     },
+     "h_t7": {
       "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 2,
       "worse": 0,
       "tie": 0,
-      "kills": 1
-     }
-    },
-    "opportunist": {
-     "h_never": {
-      "better": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
       "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 3,
       "tie": 0,
       "kills": 0
      },
      "h_gearA": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
       "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "opportunist": {
+     "h_t10": {
+      "better": 2,
       "worse": 1,
       "tie": 0,
       "kills": 0
      },
-     "h_t2": {
-      "better": 0,
+     "h_t4": {
+      "better": 1,
       "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 1,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      },
      "h_n3": {
-      "better": 0,
+      "better": 2,
       "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 1,
-      "worse": 0,
+      "better": 6,
+      "worse": 1,
       "tie": 0,
-      "kills": 0
+      "kills": 2
      },
      "sword_rush": {
-      "better": 1,
-      "worse": 0,
+      "better": 6,
+      "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "runner": {
-      "better": 0,
-      "worse": 1,
+      "better": 2,
+      "worse": 5,
       "tie": 0,
       "kills": 0
      },
      "iron_shield": {
-      "better": 0,
+      "better": 2,
+      "worse": 4,
+      "tie": 1,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 5,
+      "worse": 2,
+      "tie": 0,
+      "kills": 3
+     },
+     "h_t7": {
+      "better": 1,
       "worse": 1,
       "tie": 0,
       "kills": 0
      },
-     "wood_rush": {
-      "better": 0,
+     "h_t14": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 0,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 1,
       "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 1,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 0,
+      "worse": 2,
       "tie": 0,
       "kills": 0
      }
     },
     "iron_shield": {
-     "h_never": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+     "h_t10": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
-     "h_gearA": {
-      "better": 0,
+     "h_t4": {
+      "better": 2,
       "worse": 0,
-      "tie": 1,
-      "kills": 0
+      "tie": 0,
+      "kills": 1
      },
-     "h_t2": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+     "h_n1": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
       "kills": 0
      },
      "h_n3": {
-      "better": 0,
-      "worse": 0,
-      "tie": 1,
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
       "kills": 0
      },
      "fists": {
-      "better": 1,
-      "worse": 0,
+      "better": 6,
+      "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "sword_rush": {
-      "better": 1,
+      "better": 7,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
      "runner": {
-      "better": 0,
-      "worse": 0,
+      "better": 6,
+      "worse": 1,
+      "tie": 0,
+      "kills": 2
+     },
+     "opportunist": {
+      "better": 4,
+      "worse": 2,
       "tie": 1,
       "kills": 0
      },
-     "opportunist": {
-      "better": 1,
+     "wood_rush": {
+      "better": 6,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t7": {
+      "better": 2,
       "worse": 0,
       "tie": 0,
       "kills": 0
      },
-     "wood_rush": {
+     "h_t14": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
       "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 2,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 1,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 2,
       "worse": 0,
       "tie": 0,
       "kills": 0
      }
     },
     "wood_rush": {
+     "h_t10": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t4": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 5,
+      "worse": 2,
+      "tie": 0,
+      "kills": 4
+     },
+     "sword_rush": {
+      "better": 6,
+      "worse": 1,
+      "tie": 0,
+      "kills": 6
+     },
+     "runner": {
+      "better": 1,
+      "worse": 6,
+      "tie": 0,
+      "kills": 1
+     },
+     "opportunist": {
+      "better": 2,
+      "worse": 5,
+      "tie": 0,
+      "kills": 1
+     },
+     "iron_shield": {
+      "better": 1,
+      "worse": 6,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t7": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 3,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 1,
+      "worse": 2,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_never": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_t7": {
+     "h_t14": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
      "h_never": {
       "better": 0,
       "worse": 1,
       "tie": 0,
       "kills": 0
-     },
-     "h_gearA": {
+     }
+    },
+    "h_t14": {
+     "h_t7": {
       "better": 0,
       "worse": 1,
       "tie": 0,
       "kills": 0
      },
-     "h_t2": {
+     "h_gearB": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 1
+     },
+     "h_gearA": {
       "better": 0,
       "worse": 1,
       "tie": 0,
@@ -3277,34 +5385,404 @@
       "worse": 1,
       "tie": 0,
       "kills": 0
-     },
-     "fists": {
-      "better": 1,
-      "worse": 0,
+     }
+    },
+    "h_gearB": {
+     "h_t7": {
+      "better": 0,
+      "worse": 1,
       "tie": 0,
-      "kills": 1
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
      },
      "sword_rush": {
       "better": 1,
-      "worse": 0,
+      "worse": 1,
       "tie": 0,
-      "kills": 1
+      "kills": 0
      },
      "runner": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
       "better": 0,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 0,
+      "worse": 0,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_n2": {
+     "h_t7": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 2,
       "worse": 1,
       "tie": 0,
       "kills": 0
      },
      "opportunist": {
       "better": 1,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 2,
+      "worse": 0,
+      "tie": 1,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t10": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA_or_t10": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_gearA_or_t10": {
+     "h_gearA": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t4": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 1,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 1,
       "worse": 0,
       "tie": 0,
       "kills": 1
      },
-     "iron_shield": {
+     "h_t7": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
       "better": 0,
       "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t10": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_gearA": {
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_never": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t4": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
+      "better": 1,
+      "worse": 1,
+      "tie": 1,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 2,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 3,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t14": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n3": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearB": {
+      "better": 0,
+      "worse": 0,
+      "tie": 1,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n2": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t10": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     }
+    },
+    "h_never": {
+     "h_gearA_or_t10": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_gearA": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t4": {
+      "better": 1,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "runner": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "opportunist": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "iron_shield": {
+      "better": 0,
+      "worse": 2,
+      "tie": 0,
+      "kills": 0
+     },
+     "wood_rush": {
+      "better": 1,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "fists": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "sword_rush": {
+      "better": 2,
+      "worse": 0,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_n1": {
+      "better": 0,
+      "worse": 1,
+      "tie": 0,
+      "kills": 0
+     },
+     "h_t7": {
+      "better": 1,
+      "worse": 0,
       "tie": 0,
       "kills": 0
      }

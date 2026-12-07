@@ -1,0 +1,86 @@
+@@{"ev":"spawned","t":null,"name":"lookto_behind_u","variant":"hider","params":{"runDistance":300,"huntAfter":600,"huntGear":["iron_sword","shield"],"huntArmour":0,"huntWhenOthers":1,"gearList":["shield","iron_sword","iron_helmet","iron_boots","iron_chestplate","bucket"],"planks":28,"food":8,"avoidRange":24,"shelter":"dig","pillarHeight":10,"chaseRange":160,"fight":{"shield":true,"crits":true,"reach":5.5}}}
+[   0.0 lookto_behind_u] go: variant hider {"runDistance":300,"huntAfter":600,"huntGear":["iron_sword","shield"],"huntArmour":0,"huntWhenOthers":1,"gearList":["shield","iron_sword","iron_helmet","iron_boots","iron_chestplate","bucket"],"planks":28,"food":8,"avoidRange":24,"shelter":"dig","pillarHeight":10,"chaseRange":160,"fight":{"shield":true,"crits":true,"reach":5.5}}
+@@{"ev":"start","t":0,"name":"lookto_behind_u","variant":"hider","pos":[-580,62,61],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0}
+[   0.3 lookto_behind_u] -> run
+@@{"ev":"status","t":5,"job":"run","pos":[-574,62,66],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":2}
+@@{"ev":"status","t":10,"job":"run","pos":[-570,63,72],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":2}
+@@{"ev":"status","t":15,"job":"run","pos":[-565,62,81],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":3}
+@@{"ev":"status","t":20,"job":"run","pos":[-556,62,90],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":3}
+@@{"ev":"status","t":25,"job":"run","pos":[-551,62,99],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":3}
+@@{"ev":"status","t":30,"job":"run","pos":[-550,62,111],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":3}
+@@{"ev":"status","t":35,"job":"run","pos":[-545,62,118],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":3}
+@@{"ev":"status","t":40,"job":"run","pos":[-541,63,123],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":5}
+@@{"ev":"status","t":45,"job":"run","pos":[-535,62,129],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":4}
+@@{"ev":"status","t":50,"job":"run","pos":[-531,63,134],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":4}
+@@{"ev":"status","t":55,"job":"run","pos":[-527,62,141],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":7}
+@@{"ev":"status","t":60,"job":"run","pos":[-525,63,145],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":8}
+@@{"ev":"status","t":65,"job":"run","pos":[-521,63,148],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":8}
+@@{"ev":"status","t":70,"job":"run","pos":[-515,62,154],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":9}
+@@{"ev":"status","t":75,"job":"run","pos":[-511,63,162],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":9}
+@@{"ev":"status","t":80,"job":"run","pos":[-504,63,171],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":15}
+@@{"ev":"status","t":85,"job":"run","pos":[-496,62,180],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":16}
+@@{"ev":"status","t":90,"job":"run","pos":[-487,62,189],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+@@{"ev":"status","t":95,"job":"run","pos":[-481,65,197],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+@@{"ev":"status","t":100,"job":"run","pos":[-471,66,211],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+@@{"ev":"status","t":105,"job":"run","pos":[-463,62,225],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+@@{"ev":"status","t":110,"job":"run","pos":[-455,63,231],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":115,"job":"run","pos":[-443,64,236],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":120,"job":"run","pos":[-427,63,246],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":125,"job":"run","pos":[-421,63,269],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":130,"job":"run","pos":[-410,63,286],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":135,"job":"run","pos":[-407,63,289],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":18}
+@@{"ev":"status","t":140,"job":"run","pos":[-405,62,293],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+@@{"ev":"status","t":145,"job":"run","pos":[-404,63,303],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":17}
+[ 146.4 lookto_behind_u] -> gear
+@@{"ev":"status","t":150,"job":"gear","pos":[-401,65,314],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":16}
+@@{"ev":"status","t":155,"job":"gear","pos":[-401,65,314],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":16}
+@@{"ev":"status","t":160,"job":"gear","pos":[-401,65,314],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":14}
+@@{"ev":"status","t":165,"job":"gear","pos":[-402,63,314],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1},"hits":0,"players":13}
+[ 166.1 lookto_behind_u] -> flee:RoedKaempfer6
+@@{"ev":"status","t":170,"job":"flee:RoedKaempfer6","pos":[-401,63,309],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":13}
+@@{"ev":"status","t":175,"job":"flee:RoedKaempfer6","pos":[-386,62,302],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":13}
+@@{"ev":"status","t":180,"job":"flee:RoedKaempfer6","pos":[-376,62,295],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":13}
+@@{"ev":"status","t":185,"job":"flee:RoedKaempfer6","pos":[-367,66,279],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":13}
+[ 189.9 lookto_behind_u] -> gear
+@@{"ev":"status","t":190,"job":"gear","pos":[-354,66,268],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":12}
+@@{"ev":"status","t":195,"job":"gear","pos":[-354,66,268],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":12}
+@@{"ev":"status","t":200,"job":"gear","pos":[-354,66,268],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":12}
+@@{"ev":"status","t":205,"job":"gear","pos":[-354,66,268],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":0,"players":12}
+[ 205.9 lookto_behind_u] -> fight:zombie#46543
+@@{"ev":"status","t":210,"job":"fight:zombie#46543","pos":[-349,66,268],"hp":16,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":13,"players":12}
+[ 210.4 lookto_behind_u] -> fight:spider#46493
+[ 212.2 lookto_behind_u] -> fight:zombie#46543
+[ 212.7 lookto_behind_u] -> fight:spider#46493
+[ 213.2 lookto_behind_u] -> fight:zombie#46543
+[ 213.7 lookto_behind_u] -> fight:spider#46493
+[ 214.2 lookto_behind_u] -> fight:zombie#46543
+[ 214.9 lookto_behind_u] -> fight:spider#46493
+@@{"ev":"status","t":215,"job":"fight:spider#46493","pos":[-349,66,269],"hp":4,"food":18,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":31,"players":12}
+[ 215.4 lookto_behind_u] -> fight:zombie#46543
+[ 215.9 lookto_behind_u] -> fight:spider#46493
+[ 215.9 lookto_behind_u] died
+@@{"ev":"death","t":215.9,"pos":[-349,66,269],"hp":4,"food":18,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":31}
+@@{"ev":"end","t":215.9,"reason":"death","pos":[-349,66,270],"hp":0,"food":18,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{"sand":1,"spruce_log":5},"hits":34}
+[disconnected] lookto_behind_u disconnect.quitting
+[pvp] out of this round, waiting for a reset
+[   pre lookto_behind_u] out of the round, waiting for "!reset lookto" in chat
+[   pre lookto_behind_u] died
+@@{"ev":"death","t":null}
+@@{"ev":"end","t":null,"reason":"death","pos":[-444,68,320],"hp":0,"food":17,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{},"hits":0}
+[disconnected] lookto_behind_u disconnect.quitting
+[pvp] out of this round, waiting for a reset
+[   pre lookto_behind_u] out of the round, waiting for "!reset lookto" in chat
+[   pre lookto_behind_u] died
+@@{"ev":"death","t":null}
+@@{"ev":"end","t":null,"reason":"death","pos":[-441,69,324],"hp":0,"food":17,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{},"hits":0}
+[disconnected] lookto_behind_u disconnect.quitting
+[pvp] out of this round, waiting for a reset
+[   pre lookto_behind_u] out of the round, waiting for "!reset lookto" in chat
+[   pre lookto_behind_u] died
+@@{"ev":"death","t":null}
+@@{"ev":"end","t":null,"reason":"death","pos":[-456,68,314],"hp":0,"food":17,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{},"hits":0}
+[disconnected] lookto_behind_u disconnect.quitting
+[pvp] out of this round, waiting for a reset
+[   pre lookto_behind_u] out of the round, waiting for "!reset lookto" in chat
+@@{"ev":"end","t":null,"reason":"interrupted","pos":[-451,68,325],"hp":20,"food":20,"gear":{"weapon":null,"shield":false,"armour":[],"armourPoints":0,"tools":[]},"inv":{},"hits":0}
+[disconnected] lookto_behind_u disconnect.quitting
