@@ -24,7 +24,9 @@ module.exports = function (S) {
       const me = bot.entity.position
       if (threat.isValid === false || tp.distanceTo(me) >= distance) return true
       const angle = Math.atan2(me.z - tp.z, me.x - tp.x) + turn
-      const ok = await S.goto(token, new goals.GoalNearXZ(Math.round(me.x + Math.cos(angle) * 24), Math.round(me.z + Math.sin(angle) * 24), 3), 6000, { stuckMs: 1500, mode: 'travel' })
+      const to = S.clampXZ(me.x + Math.cos(angle) * 24, me.z + Math.sin(angle) * 24, 6) // along the border when it is in the way
+      if (Math.hypot(to.x - me.x, to.z - me.z) < 6) { if (Math.abs(turn) > 6) return false; turn = turn > 0 ? -(turn + 0.8) : -turn + 0.8; continue }
+      const ok = await S.goto(token, new goals.GoalNearXZ(Math.round(to.x), Math.round(to.z), 3), 6000, { stuckMs: 1500, mode: 'travel' })
       if (!ok && bot.entity.position.distanceTo(me) < 6) turn = turn > 0 ? -(turn + 0.8) : -turn + 0.8
       else turn = 0
     }

@@ -16,7 +16,7 @@ module.exports = function (S) {
 
   S.findBlocks = (names, range = 48, count = 40) => {
     const ids = names.map(n => bot.registry.blocksByName[n]?.id).filter(id => id !== undefined)
-    return bot.findBlocks({ matching: ids, maxDistance: range, count }).filter(p => !isFailed(p))
+    return bot.findBlocks({ matching: ids, maxDistance: range, count }).filter(p => !isFailed(p) && S.insideBorder(p, 1))
   }
 
   S.dig = async (token, block, ms = 12000) => {

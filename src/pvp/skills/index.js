@@ -51,6 +51,11 @@ function createSkills (bot, { log = console.log, event = () => {} } = {}) {
     newToken: () => ({ cancelled: false }),
     check (token) { if (token && token.cancelled) throw new Cancelled() },
     elapsed: () => (Date.now() - S.startedAt) / 1000,
+    // Players may be attacked only from fightAt on (set by run.js when the fight phrase is
+    // seen; at "go" when there is no separate fight phrase). null = preparation, no PvP.
+    fightAt: null,
+    fightAllowed: () => S.fightAt != null,
+    sinceFight: () => S.fightAt != null ? (Date.now() - S.fightAt) / 1000 : 0,
     // waits until pred() is true; false on timeout. Polls every 50 ms (one game tick).
     async waitFor (pred, ms, token) {
       const end = Date.now() + ms

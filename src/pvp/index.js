@@ -5,8 +5,9 @@
 //   npm run pvp -- [--variant <name>] [--params '<json>'] [--name BotName]
 //
 // This file only supervises run.js so the bot can be reset from chat:
-//   "tu es"          in chat -> the bot starts its round
-//   "!reset lookto"  in chat -> the bot drops everything, rejoins and waits for "tu es" again
+//   "start"          in chat -> the preparation begins: run, gear up, attack no player
+//   "tu es"          in chat -> fighting is allowed (also starts the round if "start" was missed)
+//   "!reset lookto"  in chat -> the bot drops everything, rejoins and waits for "start" again
 // After a death the bot stays out (connected, not respawned, doing nothing) until it is reset.
 const { spawn } = require('child_process')
 const path = require('path')

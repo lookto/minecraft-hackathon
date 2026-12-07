@@ -6,8 +6,9 @@ const params = {
   minRun: 110, // ... or from here on as soon as no player is within runClear and trees are near
   runClear: 70,
   nightRun: 60, // ... or here if it is night (then: straight into a hole)
-  // --- when to switch to hunting (latched; any trigger that is set can fire) ---
-  huntAfter: 600, // seconds since the start; 0 = the clock never triggers
+  // --- when to switch to hunting (latched; any trigger that is set can fire, never before
+  //     the fight phrase: during the preparation the bot only gears up and keeps away) ---
+  huntAfter: 600, // seconds since fighting was allowed ("tu es"); 0 = the clock never triggers
   huntGear: ['iron_sword', 'shield'], // hunt once all of these are owned; [] = gear never triggers
   huntArmour: 0, // ... and at least this many armour pieces are worn
   huntWhenOthers: -1, // hunt when at most this many OTHER players are alive; -1 = never (league: "gear or 10 min" alone scored best, 0.87)
@@ -62,10 +63,11 @@ module.exports = {
       return treeCheck.value
     }
     function trigger () {
-      if (p.huntAfter > 0 && ctx.elapsed() > p.huntAfter) return 'clock'
+      if (!ctx.fightAllowed()) return null // preparation: gear up, never hunt
+      if (p.huntAfter > 0 && ctx.sinceFight() > p.huntAfter) return 'clock'
       const armour = S.gear().armour.length
       if (p.huntGear.length && p.huntGear.every(S.owns) && armour >= p.huntArmour) return 'gear'
-      if (p.huntWhenOthers >= 0 && ctx.elapsed() > 20 && S.othersAlive().length <= p.huntWhenOthers) return 'field'
+      if (p.huntWhenOthers >= 0 && ctx.sinceFight() > 20 && S.othersAlive().length <= p.huntWhenOthers) return 'field'
       return null
     }
     return {
@@ -74,6 +76,16 @@ module.exports = {
         // with us, so hit back after its first punch instead of collecting more of them
         const cornered = ctx.cornered({ hits: 1, grace: 3 })
         if (cornered) return ctx.do.fight(cornered.entity)
+        // preparation (no PvP before the fight phrase): somebody is hitting us -> run straight
+        // away from them, also during the opening run (whose route ignores who is chasing us)
+        if (!ctx.fightAllowed()) {
+          if (ctx.jobName()?.startsWith('flee:') && ctx.jobAge() < 12) return null
+          const att = S.lastAttacker()
+          if (att && att.ago < 3 && att.entity.position.distanceTo(bot.entity.position) < 12) return ctx.do.flee(att.entity, { distance: 40, ms: 15000 })
+        }
+        // the world border (it may shrink onto our hole): get back inside, before anything else
+        const edge = ctx.do.border()
+        if (edge) return edge
         if (!st.ran) {
           // The run ends at runDistance, or earlier as soon as nobody is near and there is wood:
           // on the real map 300 blocks took 146 s and ended where no tree stood. By night it

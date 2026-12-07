@@ -9,9 +9,12 @@
 //              other fight options.
 //   --name     user name, max 16 characters (default: env MC_USERNAME, else lookto_behind_u)
 //   --start    chat  = stand still until the start phrase appears in chat (default; the real
-//                      event). The phrase is "tu es", any sender; change it with
-//                      --start-phrase or env PVP_START_PHRASE.
-//              now   = act as soon as the bot has spawned
+//                      event). Two phrases, any sender, case ignored, whole words:
+//                        "start"  the preparation begins: run, hide, gear up; no player is
+//                                 attacked (change with --start-phrase / PVP_START_PHRASE)
+//                        "tu es"  fighting is allowed from now on (change with --fight-phrase /
+//                                 PVP_FIGHT_PHRASE). Seen before "start" it starts both at once.
+//              now   = act as soon as the bot has spawned, fighting allowed at once
 //              stdin = wait for a line "go" on stdin (the arena runner starts all bots that way)
 // Connection: env MC_HOST, MC_PORT, MC_AUTH, MC_VERSION (see ../common.js). ALLIES=a,b are
 // never attacked.
@@ -30,7 +33,10 @@ const { createSkills } = require('./skills')
 const { startBrain } = require('./brain')
 
 const DEFAULT_VARIANT = 'hider' // the competition entry: best full-round score in the league
-const START_PHRASE = 'tu es' // the round starts when this appears in chat
+const START_PHRASE = 'start' // the preparation starts when this appears in chat
+const FIGHT_PHRASE = 'tu es' // ... and fighting is allowed once this does
+// whole words only: "start" must not fire on "restart" or "started"
+const said = (line, phrase) => new RegExp(`(^|[^a-z0-9_])${phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z0-9_])`).test(line)
 const VARIANT_DIR = path.join(__dirname, 'variants')
 const MILESTONES = /_(sword|pickaxe|axe|helmet|chestplate|leggings|boots)$|^(shield|furnace|iron_ingot|raw_iron|crafting_table|bucket|water_bucket|lava_bucket)$/
 
@@ -74,6 +80,7 @@ function main () {
   // default: stand still until the start phrase is said in chat; --start now skips the wait
   const startMode = args.start || process.env.PVP_START || 'chat'
   const startPhrase = String(args['start-phrase'] || process.env.PVP_START_PHRASE || START_PHRASE).trim().toLowerCase()
+  const fightPhrase = String(args['fight-phrase'] || process.env.PVP_FIGHT_PHRASE || FIGHT_PHRASE).trim().toLowerCase()
 
   const bot = createBot('lookto_behind_u', { username: args.name, respawn: false })
   bot.loadPlugin(pathfinder)
@@ -139,6 +146,7 @@ function main () {
     event('death', last || {})
     // give the server's death message a moment to arrive so we can say who did it
     setTimeout(() => {
+      log(`death: ${killedBy ? `killed by ${killedBy}` : ''}${deathCause ? ` (${deathCause})` : ' (no death message seen)'}`)
       if (announce) say(killedBy ? `${killedBy} killed me. Remember that name.` : (deathCause ? `I am dead: ${deathCause}.` : 'I am dead.'))
       setTimeout(() => finish('death', supervised ? 76 : 0), announce ? 400 : 0) // supervised: stay out until "!reset"; arena: just end
     }, announce ? 600 : 0)
@@ -199,29 +207,53 @@ function main () {
     if (bot.health <= 0) bot.respawn()
     event('spawned', { name: bot.username, variant: variantName, params })
 
+    // Waiting means standing still, with one exception: outside the world border it hurts, so
+    // walk back inside (the brain takes over this check after "go")
+    let borderWalk = null
+    const borderWatch = setInterval(() => {
+      if (borderWalk || !bot.entity || bot.health <= 0 || S.insideBorder(bot.entity.position, 1)) return
+      const b = S.border()
+      log('outside the world border, walking back in')
+      const token = S.newToken()
+      borderWalk = { token, done: S.travel(token, { x: b.x, z: b.z, ms: 30000, reach: Math.max(4, b.radius - 12) }).catch(() => {}).finally(() => { borderWalk = null }) }
+    }, 1000)
+    const stopBorderWatch = async () => {
+      clearInterval(borderWatch)
+      if (borderWalk) { borderWalk.token.cancelled = true; bot.pathfinder.setGoal(null); await borderWalk.done }
+    }
+    let fightSeen = false
+    let prepping = false // start phrase seen
     if (startMode === 'chat') {
-      log(`waiting for "${startPhrase}" in chat`)
+      log(`waiting for "${startPhrase}" in chat (preparation), then "${fightPhrase}" (fighting)`)
       // any chat line counts: a player, the server console (/say) or a system announcement
       await new Promise(resolve => {
         const onMessage = (text, position) => {
           if (position === 'game_info') return // action bar
           const line = String(text).toLowerCase()
           if (line.startsWith(`<${bot.username.toLowerCase()}>`)) return // our own chat
-          if (!line.includes(startPhrase)) return
-          bot.removeListener('messagestr', onMessage)
-          log(`start phrase seen: ${String(text).slice(0, 80)}`)
-          resolve()
+          if (!fightSeen && said(line, fightPhrase)) {
+            fightSeen = true
+            bot.removeListener('messagestr', onMessage)
+            if (prepping) { S.fightAt = Date.now(); log(`fight phrase seen, fighting allowed: ${String(text).slice(0, 80)}`); event('fight') } else log(`fight phrase seen before the start phrase, starting with fighting allowed: ${String(text).slice(0, 80)}`)
+            resolve()
+          } else if (!prepping && said(line, startPhrase)) {
+            prepping = true
+            log(`start phrase seen, preparation begins: ${String(text).slice(0, 80)}`)
+            resolve()
+          }
         }
         bot.on('messagestr', onMessage)
       })
     } else if (startMode === 'stdin') {
       await new Promise(resolve => readline.createInterface({ input: process.stdin }).on('line', line => { if (line.trim() === 'go') resolve() }))
     }
+    await stopBorderWatch()
     await withTimeout(bot.waitForChunksToLoad(), 8000, 'chunks').catch(() => {})
     startedAt = Date.now()
     S.startedAt = startedAt
     S.spawnPoint = bot.entity.position.clone()
-    log(`go: variant ${variantName} ${JSON.stringify(params)}`)
+    if (startMode !== 'chat' || fightSeen) S.fightAt = startedAt
+    log(`go (${S.fightAllowed() ? 'fighting allowed' : `preparation, no PvP until "${fightPhrase}"`}): variant ${variantName} ${JSON.stringify(params)}`)
     event('start', { name: bot.username, variant: variantName, ...snapshot() })
 
     const seen = new Set()

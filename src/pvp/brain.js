@@ -23,7 +23,8 @@
 //   ctx.do.flee(entity|pos, { distance, ms })
 //   ctx.do.eat()
 //   ctx.do.idle()
-//   ctx.do.survive()      the common reflexes, or null: come up for air, eat when hungry and
+//   ctx.do.border()       back inside the world border when at or past its edge, or null
+//   ctx.do.survive()      the common reflexes (ctx.do.border() first), or null: come up for air, eat when hungry and
 //                         nobody is close, step away from a creeper, fight a monster in our
 //                         face (one at a time) or, while unarmed, move away from it ('evade')
 //   ctx.target(enemies)   whom to fight: the current opponent while close, else the nearest
@@ -33,7 +34,10 @@
 //   ctx.jobName()         name of the running job or null
 //   ctx.jobAge()          seconds it has been running
 //   ctx.last(name)        { value, error, at (ms), took (ms) } of the last finished job of that name
-//   ctx.elapsed()         seconds since "go"
+//   ctx.elapsed()         seconds since "go" (the start of the preparation)
+//   ctx.fightAllowed()    players may be attacked (fight phrase seen); before that
+//                         ctx.do.fight on a player flees instead and ctx.cornered() is null
+//   ctx.sinceFight()      seconds since fighting was allowed, 0 before
 //   ctx.state             a plain object for the variant's own notes
 //   ctx.log(...)          log line;  ctx.event(type, data) structured line for the arena runner
 const { Cancelled } = require('./skills')
@@ -54,6 +58,8 @@ function startBrain (bot, S, variant, params, { log, event }) {
     event,
     state: {},
     elapsed: S.elapsed,
+    fightAllowed: S.fightAllowed,
+    sinceFight: S.sinceFight,
     jobName: () => current?.name || null,
     jobAge: () => current ? (Date.now() - current.startedAt) / 1000 : 0,
     fighting: () => current?.name.startsWith('fight:') ? current.name.slice(6) : null,
@@ -65,10 +71,11 @@ function startBrain (bot, S, variant, params, { log, event }) {
     // the first `grace` seconds: everybody stands in one spot then, a stray punch is no reason
     // to join the brawl, leaving is better.
     cornered: ({ range = 4.5, hits = 2, grace = 6 } = {}) => {
+      if (!S.fightAllowed()) return null // preparation: no PvP, the hider's avoidRange flees instead
       const enemies = S.enemies()
       const current = enemies.find(e => e.name === ctx.fighting() && e.distance < 6)
       if (current) return current
-      if (S.elapsed() < grace || S.hitsTaken(4) < hits) return null
+      if (S.sinceFight() < grace || S.hitsTaken(4) < hits) return null
       const attacker = S.lastAttacker()
       return enemies.find(e => e.distance < range && attacker && e.name === attacker.name) || enemies.find(e => e.distance < range) || null
     },
@@ -79,7 +86,8 @@ function startBrain (bot, S, variant, params, { log, event }) {
       idle: () => ({ name: 'idle', run: () => S.sleep(500) }),
       eat: () => ({ name: 'eat', run: token => S.eat(token) }),
       flee: (from, opts = {}) => ({ name: `flee:${from?.username || from?.name || 'point'}`, run: token => S.flee(token, { from, ...opts }) }),
-      fight: (entity, opts = {}) => ({
+      // Before the fight phrase a player is never attacked (any variant): move away instead.
+      fight: (entity, opts = {}) => entity.type === 'player' && !S.fightAllowed() ? ctx.do.flee(entity, { distance: 40, ms: 15000 }) : ({
         name: `fight:${entity.username || entity.name + '#' + entity.id}`,
         run: async token => {
           const result = await S.fight(token, entity, { ...(params.fight || {}), ...opts })
@@ -87,7 +95,15 @@ function startBrain (bot, S, variant, params, { log, event }) {
           return result
         }
       }),
+      // outside or at the edge of the world border (it may be shrinking): get well inside
+      border: () => {
+        if (ctx.jobName() === 'border' || S.insideBorder(bot.entity.position, 3)) return ctx.jobName() === 'border' ? ctx.do.job('border', () => {}) : null
+        const b = S.border()
+        return ctx.do.job('border', token => S.travel(token, { x: b.x, z: b.z, ms: 30000, reach: Math.max(4, b.radius - 16) }))
+      },
       survive: () => {
+        const edge = ctx.do.border()
+        if (edge) return edge
         if (S.submergedSeconds() > 7 || (ctx.jobName() === 'surface' && S.submergedSeconds() > 0)) return ctx.do.job('surface', token => S.surface(token))
         const creeper = S.hostilesNear(5).find(e => e.name === 'creeper')
         if (creeper) return ctx.do.flee(creeper, { distance: 12, ms: 6000 })

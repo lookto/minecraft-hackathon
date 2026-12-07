@@ -64,7 +64,7 @@ module.exports = function (S) {
   }
 
   S.gotoNear = (token, pos, range = 2, ms = 15000) => S.goto(token, new goals.GoalNear(pos.x, pos.y, pos.z, range), ms)
-  S.gotoXZ = (token, x, z, ms = 15000) => S.goto(token, new goals.GoalXZ(Math.round(x), Math.round(z)), ms)
+  S.gotoXZ = (token, x, z, ms = 15000) => { ({ x, z } = S.clampXZ(x, z, 6)); return S.goto(token, new goals.GoalXZ(Math.round(x), Math.round(z)), ms) }
 
   S.unstick = async () => {
     const side = Math.random() < 0.5 ? 'left' : 'right'
@@ -76,6 +76,7 @@ module.exports = function (S) {
   }
 
   S.travel = async (token, { x, z, ms = 60000, reach = 8, hop = 64 }) => {
+    ({ x, z } = S.clampXZ(x, z, 8)) // never aim past the world border
     const end = Date.now() + ms
     let detour = 0
     let mode = 'travel'
@@ -91,7 +92,8 @@ module.exports = function (S) {
       reachNow *= 2
       // aim at the SURFACE of the target column: a goal without a height lets the pathfinder
       // wander down into caves and ravines on the way (a hider was shot by a cave skeleton so)
-      const tx = Math.round(p.x + Math.cos(angle) * step); const tz = Math.round(p.z + Math.sin(angle) * step)
+      const hopTo = S.clampXZ(p.x + Math.cos(angle) * step, p.z + Math.sin(angle) * step, 6)
+      const tx = Math.round(hopTo.x); const tz = Math.round(hopTo.z)
       const ty = S.surfaceY(tx, tz)
       const ok = await S.goto(token, ty === null ? new goals.GoalNearXZ(tx, tz, 3) : new goals.GoalNear(tx, ty, tz, 4),
         Math.min(25000, end - Date.now()), { mode, stuckMs: 2500 })
@@ -130,8 +132,11 @@ module.exports = function (S) {
       const p = bot.entity.position
       const far = Math.hypot(p.x - origin.x, p.z - origin.z)
       if (far >= distance) return true
-      // aim a bit beyond; S.travel handles the hops and detours
-      await S.travel(token, { x: origin.x + Math.cos(angle) * (distance + 10), z: origin.z + Math.sin(angle) * (distance + 10), ms: Math.min(30000, end - Date.now()) })
+      // aim a bit beyond; S.travel handles the hops and detours. The world border may come
+      // first: then the run ends there (pick a direction with room: S.openAngle does)
+      const aim = S.clampXZ(origin.x + Math.cos(angle) * (distance + 10), origin.z + Math.sin(angle) * (distance + 10), 8)
+      if (Math.hypot(aim.x - p.x, aim.z - p.z) <= 12) return true
+      await S.travel(token, { x: aim.x, z: aim.z, ms: Math.min(30000, end - Date.now()) })
       const q = bot.entity.position
       if (q.distanceTo(p) < 8) angle += (Math.random() < 0.5 ? 1 : -1) * 0.9 // this direction is blocked
     }
@@ -160,7 +165,8 @@ module.exports = function (S) {
     for (let i = 0; i < 16; i++) {
       const a = (i + Math.random()) / 16 * Math.PI * 2
       const gap = dirs.length ? Math.min(...dirs.map(d => Math.abs(Math.atan2(Math.sin(a - d), Math.cos(a - d))))) / Math.PI : Math.random() * 0.3
-      const score = gap - 2 * S.waterAhead(a)
+      // the world border close ahead is a dead end: no room to run, cornered against the wall
+      const score = gap - 2 * S.waterAhead(a) - 1.5 * (1 - Math.min(S.roomAlong(a), 150) / 150)
       if (score > bestScore) { bestScore = score; best = a }
     }
     return best
