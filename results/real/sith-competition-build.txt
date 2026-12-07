@@ -1,0 +1,59 @@
+npm notice run minecraft-hackathon@1.0.0 final:build
+npm notice run MC_HOST=flat.oforge.com MC_PORT=25566 node src/build/index.js --from 176,-61,-64 --to 303,-61,63 --design sith --size large --clear
+[build 00:01] area x 176..303 z -64..63, ground y -61
+[build 00:01] build x 178..300 y -61..20 z -62..60, local origin at (239, -60, -1)
+[build 00:01] 105745 blocks: tier 1: 58705, tier 2: 33214, tier 3: 13826
+[build 00:01] 1 bot(s): Sith_Lord, no time limit
+[build 00:03] Sith_Lord joined at (-4, -60, -9)
+[build 00:05] clearing x 176..303, y -60..69, z -64..63 with /fill
+[build 00:13] cleared 0 block(s) with 0 /fill command(s) in 8s
+[build 00:13] build pass
+[build 00:13] starting tier 1: 58705 blocks
+[build 00:16] build: T1 1268/58705  T2 0/33214  T3 0/13826 | 426.6 blocks/s, placed 1268, dug 0, failed 0 | ETA 4m05s | bots 1/1
+[build 00:31] build: T1 5192/58705  T2 0/33214  T3 0/13826 | 261.6 blocks/s, placed 5192, dug 0, failed 0 | ETA 6m24s | bots 1/1
+[build 00:46] build: T1 11313/58705  T2 0/33214  T3 0/13826 | 334.8 blocks/s, placed 11313, dug 0, failed 0 | ETA 4m42s | bots 1/1
+[build 01:01] build: T1 18448/58705  T2 0/33214  T3 0/13826 | 381.8 blocks/s, placed 18448, dug 0, failed 0 | ETA 3m49s | bots 1/1
+[build 01:16] build: T1 23455/58705  T2 0/33214  T3 0/13826 | 369.8 blocks/s, placed 23455, dug 0, failed 0 | ETA 3m43s | bots 1/1
+[build 01:31] build: T1 30002/58705  T2 0/33214  T3 0/13826 | 413.5 blocks/s, placed 30002, dug 0, failed 0 | ETA 3m03s | bots 1/1
+[build 01:46] build: T1 34670/58705  T2 0/33214  T3 0/13826 | 360.5 blocks/s, placed 34670, dug 0, failed 0 | ETA 3m17s | bots 1/1
+[build 02:01] build: T1 42793/58705  T2 0/33214  T3 0/13826 | 405.8 blocks/s, placed 42793, dug 0, failed 0 | ETA 2m35s | bots 1/1
+[build 02:16] build: T1 49887/58705  T2 0/33214  T3 0/13826 | 441.9 blocks/s, placed 49887, dug 0, failed 0 | ETA 2m06s | bots 1/1
+[build 02:31] build: T1 56981/58705  T2 0/33214  T3 0/13826 | 449.6 blocks/s, placed 56981, dug 0, failed 0 | ETA 1m48s | bots 1/1
+[build 02:35] starting tier 2: 33214 blocks
+[build 02:46] build: T1 58705/58705  T2 1440/33214  T3 0/13826 | 424.6 blocks/s, placed 60145, dug 0, failed 0 | ETA 1m47s | bots 1/1
+[build 03:01] build: T1 58705/58705  T2 7233/33214  T3 0/13826 | 356.7 blocks/s, placed 65938, dug 0, failed 0 | ETA 1m52s | bots 1/1
+[build 03:16] build: T1 58705/58705  T2 13342/33214  T3 0/13826 | 334.8 blocks/s, placed 72047, dug 0, failed 0 | ETA 1m41s | bots 1/1
+[build 03:31] build: T1 58705/58705  T2 17822/33214  T3 0/13826 | 364.0 blocks/s, placed 76527, dug 0, failed 0 | ETA 1m20s | bots 1/1
+[build 03:46] build: T1 58705/58705  T2 23112/33214  T3 0/13826 | 361.2 blocks/s, placed 81817, dug 0, failed 0 | ETA 1m06s | bots 1/1
+[build 04:01] build: T1 58705/58705  T2 26721/33214  T3 0/13826 | 324.8 blocks/s, placed 85426, dug 0, failed 0 | ETA 1m03s | bots 1/1
+[build 04:16] build: T1 58705/58705  T2 32367/33214  T3 0/13826 | 317.1 blocks/s, placed 91072, dug 0, failed 0 | ETA 46s | bots 1/1
+[build 04:23] starting tier 3: 13826 blocks
+[build 04:31] build: T1 58705/58705  T2 33214/33214  T3 1137/13826 | 275.5 blocks/s, placed 93056, dug 0, failed 0 | ETA 46s | bots 1/1
+[build 04:46] build: T1 58705/58705  T2 33214/33214  T3 2634/13826 | 212.3 blocks/s, placed 94553, dug 0, failed 0 | ETA 53s | bots 1/1
+[build 05:01] build: T1 58705/58705  T2 33214/33214  T3 4408/13826 | 181.7 blocks/s, placed 96327, dug 0, failed 0 | ETA 52s | bots 1/1
+[build 05:16] build: T1 58705/58705  T2 33214/33214  T3 5518/13826 | 106.1 blocks/s, placed 97437, dug 0, failed 0 | ETA 1m18s | bots 1/1
+[build 05:31] build: T1 58705/58705  T2 33214/33214  T3 6637/13826 | 91.7 blocks/s, placed 98556, dug 0, failed 0 | ETA 1m18s | bots 1/1
+[build 05:46] build: T1 58705/58705  T2 33214/33214  T3 7408/13826 | 66.7 blocks/s, placed 99327, dug 0, failed 0 | ETA 1m36s | bots 1/1
+[build 06:01] build: T1 58705/58705  T2 33214/33214  T3 8614/13826 | 70.1 blocks/s, placed 100533, dug 0, failed 0 | ETA 1m14s | bots 1/1
+[build 06:16] build: T1 58705/58705  T2 33214/33214  T3 9710/13826 | 68.3 blocks/s, placed 101629, dug 0, failed 0 | ETA 1m00s | bots 1/1
+[build 06:31] build: T1 58705/58705  T2 33214/33214  T3 11044/13826 | 80.8 blocks/s, placed 102963, dug 0, failed 0 | ETA 34s | bots 1/1
+[build 06:46] build: T1 58705/58705  T2 33214/33214  T3 11843/13826 | 71.8 blocks/s, placed 103762, dug 0, failed 0 | ETA 28s | bots 1/1
+[build 07:01] build: T1 58705/58705  T2 33214/33214  T3 12661/13826 | 65.6 blocks/s, placed 104580, dug 0, failed 0 | ETA 18s | bots 1/1
+[build 07:16] build: T1 58705/58705  T2 33214/33214  T3 13439/13826 | 62.1 blocks/s, placed 105358, dug 0, failed 0 | ETA 6s | bots 1/1
+[build 07:28] tier 3: gave up on 16 block(s) for now (the repair pass tries them again):
+[build 07:28]   16 x nothing to place it against: 16 lantern; e.g. at 234,-49,-30
+[build 07:28] build: T1 58705/58705  T2 33214/33214  T3 13826/13826 (16 given up) | 48.9 blocks/s, placed 105729, dug 0, failed 0 | ETA 0s | bots 1/1
+[build 07:28] repair pass: checking every block of the started tiers again
+[build 07:28] starting tier 1: 58705 blocks
+[build 07:28] starting tier 2: 33214 blocks
+[build 07:28] starting tier 3: 13826 blocks
+[build 07:30] repair: T1 58705/58705  T2 33214/33214  T3 13826/13826 | 47.6 blocks/s, placed 105748, dug 0, failed 0 | ETA 0s | bots 1/1
+[build 07:30] finished
+[build 07:30]   tier 1: build pass 58705/58705 in place, 0 skipped, 0 given up, 0 not reached; repair pass 58705/58705 in place, 0 skipped, 0 given up, 0 not reached
+[build 07:30]   tier 2: build pass 33214/33214 in place, 0 skipped, 0 given up, 0 not reached; repair pass 33214/33214 in place, 0 skipped, 0 given up, 0 not reached
+[build 07:30]   tier 3: build pass 13810/13826 in place, 0 skipped, 16 given up, 0 not reached; repair pass 13826/13826 in place, 0 skipped, 0 given up, 0 not reached
+[build 07:30]   placed 105748, dug 0, already there 105726, placer skipped 0, deferred 1366, failed 0; scheduler: 1366 deferrals, 0 errors
+[build 07:30]   deferrals by cause: 1365 x nothing to place it against; 1 x no free spot to hover within reach
+[build 07:30]   server snap-backs 5, stuck recoveries 0
+[build 07:30]   total time 7m29s
+[disconnected] Sith_Lord disconnect.quitting
